@@ -1,0 +1,100 @@
+{
+  "titulo": "A Herança dos Balcões",
+  "formato": "short",
+  "chronicle_id": "98946d7c-bc8d-4f04-b84e-0385a2e1baf5",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "narrador",
+      "texto": "O avô venceu sozinho? Filho e neta brigam no café da avó.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "ambos",
+        "titulo": "A retífica do avô"
+      }
+    },
+    {
+      "id": 2,
+      "voz": "narrador",
+      "texto": "Romeu diz: meu pai levantou essas paredes sem dever a banco nem esperar favor. O que constrói a vida é o suor de cada um.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Romeu, retificador de motores"
+      }
+    },
+    {
+      "id": 3,
+      "voz": "narrador",
+      "texto": "Clara responde: o vô ganhou o terreno porque o prefeito deu lotes aos compadres. E o tio Geraldo morreu sem aposentadoria.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Clara, 22, recém-formada"
+      }
+    },
+    {
+      "id": 4,
+      "voz": "rafael",
+      "texto": "A avó lembra: o marido acordava às três para consertar caminhão. E aceitou a cesta da igreja quando quebrou o braço.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "rafael"
+      }
+    },
+    {
+      "id": 5,
+      "voz": "luisa",
+      "texto": "Teste prático: conte a história da sua família sem a palavra sorte e sem a palavra sistema. Fica faltando alguma coisa?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "luisa"
+      }
+    },
+    {
+      "id": 6,
+      "voz": "narrador",
+      "texto": "Romeu vê o suor. Clara vê a estrutura. Na história da sua família, o que pesou mais?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "Suor, sorte ou os dois?"
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "O avô venceu sozinho? A avó responde #Shorts",
+    "descricao": "Romeu acha que o pai venceu só com o próprio braço. Clara, a filha, lembra do terreno que veio de um favor e do tio que morreu sem aposentadoria. A avó conhece os dois lados.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/98946d7c-bc8d-4f04-b84e-0385a2e1baf5?utm_source=youtube&utm_medium=short&utm_campaign=w52-a-heranca-dos-balcoes\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nNa sua família, o que pesou mais: o esforço, a sorte ou a ajuda de alguém?",
+    "tags": [
+      "shorts",
+      "família",
+      "herança",
+      "trabalho",
+      "mérito",
+      "gerações",
+      "memória",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "localizations": {
+      "en": {
+        "title": "Did grandpa make it alone? Grandma answers #Shorts",
+        "description": "Romeu believes his father made it with his own hands alone. His daughter Clara remembers the plot that came from a favor and the uncle who died without a pension. Grandma knows both sides.\n\nFictional characters. Script, narration and images made with the help of AI, under the editorial direction of Espelho Invertido.\n\nIn your family, what weighed more: effort, luck or someone's help?"
+      },
+      "es": {
+        "title": "¿El abuelo salió adelante solo? La abuela responde #Shorts",
+        "description": "Romeu cree que su padre salió adelante solo con su brazo. Su hija Clara recuerda el terreno que vino de un favor y el tío que murió sin jubilación. La abuela conoce los dos lados.\n\nPersonajes ficticios. Guion, narración e imágenes hechos con ayuda de inteligencia artificial, bajo la dirección editorial de Espelho Invertido.\n\nEn tu familia, ¿qué pesó más: el esfuerzo, la suerte o la ayuda de alguien?"
+      }
+    },
+    "thumbnail": {
+      "titulo": "A retífica do avô"
+    }
+  }
+}

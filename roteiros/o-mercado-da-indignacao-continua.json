@@ -1,0 +1,100 @@
+{
+  "titulo": "O Mercado da Indignação Contínua",
+  "formato": "short",
+  "chronicle_id": "fce55d04-e765-44b7-9f83-e0b33d6ba9bf",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "narrador",
+      "texto": "Dez mil pessoas lendo o mesmo boato. O tráfego é do Tiago.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "ambos",
+        "titulo": "O boato que paga as contas"
+      }
+    },
+    {
+      "id": 2,
+      "voz": "narrador",
+      "texto": "Tiago diz: eu não escrevo boato. Texto calmo ninguém clica. E é esse clique que paga a escola dos meus filhos.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Tiago, 34, compra tráfego"
+      }
+    },
+    {
+      "id": 3,
+      "voz": "narrador",
+      "texto": "Mariana, a irmã, responde: dois alunos meus quase brigaram por uma página igual. E o tio não dorme com medo de perder a poupança.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Mariana, professora de História"
+      }
+    },
+    {
+      "id": 4,
+      "voz": "rafael",
+      "texto": "Tiago lembra: antes, quem espalhava a fofoca cobrava em voto. Hoje cobra por clique. Mudou o pagamento. O medo é o mesmo.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "rafael"
+      }
+    },
+    {
+      "id": 5,
+      "voz": "luisa",
+      "texto": "No concreto: se o Tiago desligar a campanha hoje, outro liga amanhã. Isso livra o Tiago, ou só divide a culpa?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "luisa"
+      }
+    },
+    {
+      "id": 6,
+      "voz": "narrador",
+      "texto": "Tiago vende o que o público procura. Mariana vê quem paga a conta do medo. Onde você põe o limite?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "Serviço ou armadilha?"
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "O boato paga a escola dos filhos dele #Shorts",
+    "descricao": "Tiago compra tráfego para páginas que vivem de alarme, e é isso que paga a escola dos filhos. Mariana, a irmã, vê os alunos brigando por causa delas.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/fce55d04-e765-44b7-9f83-e0b33d6ba9bf?utm_source=youtube&utm_medium=short&utm_campaign=w52-o-mercado-da-indignacao-continua\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nSe o seu sustento dependesse de um clique em algo exagerado, você desligaria?",
+    "tags": [
+      "shorts",
+      "desinformação",
+      "boato",
+      "redes sociais",
+      "economia da atenção",
+      "família",
+      "trabalho",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "localizations": {
+      "en": {
+        "title": "Rumors pay for his kids' school #Shorts",
+        "description": "Tiago buys traffic for alarmist pages, and that pays for his kids' school. His sister Mariana, a teacher, sees her students fighting over those pages.\n\nFictional characters. Script, narration and images made with the help of AI, under the editorial direction of Espelho Invertido.\n\nIf your income depended on clicks on something exaggerated, would you switch it off?"
+      },
+      "es": {
+        "title": "El rumor paga la escuela de sus hijos #Shorts",
+        "description": "Tiago compra tráfico para páginas alarmistas, y eso paga la escuela de sus hijos. Su hermana Mariana, profesora, ve a sus alumnos pelearse por ellas.\n\nPersonajes ficticios. Guion, narración e imágenes hechos con ayuda de inteligencia artificial, bajo la dirección editorial de Espelho Invertido.\n\nSi tu sustento dependiera de clics en algo exagerado, ¿lo apagarías?"
+      }
+    },
+    "thumbnail": {
+      "titulo": "O boato que paga as contas"
+    }
+  }
+}

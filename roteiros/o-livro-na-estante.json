@@ -1,0 +1,100 @@
+{
+  "titulo": "O Livro Na Estante",
+  "formato": "short",
+  "chronicle_id": "bb47c7c0-80db-4efb-a764-047491171676",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "narrador",
+      "texto": "Um livro vermelho na mesa do café. O filho cruza os braços.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "ambos",
+        "titulo": "Um livro na mesa da cozinha"
+      }
+    },
+    {
+      "id": 2,
+      "voz": "narrador",
+      "texto": "Joaquim diz: está escrito aí o que a gente vive. Eu subi andaime frouxo no vigésimo andar porque o aluguel não esperava.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Joaquim, mestre de obras"
+      }
+    },
+    {
+      "id": 3,
+      "voz": "narrador",
+      "texto": "Neto responde: eu saí do lugar estudando e fazendo hora extra. Esse livro trata o meu esforço como se não valesse nada.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Neto, analista de sistemas"
+      }
+    },
+    {
+      "id": 4,
+      "voz": "rafael",
+      "texto": "Os dois aprenderam com a mesma dor: as costas moídas da obra. Um quer mudar a regra. O outro quis escapar dela.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "rafael"
+      }
+    },
+    {
+      "id": 5,
+      "voz": "luisa",
+      "texto": "Teste prático: quantos colegas do Neto fizeram a mesma hora extra e não subiram? Se ninguém sabe, a conta ainda não fechou.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "luisa"
+      }
+    },
+    {
+      "id": 6,
+      "voz": "narrador",
+      "texto": "O esforço do Neto é real. A porta estava aberta para todos? Responda com o nome de alguém que você conhece.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "Mérito ou porta aberta?"
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "Um livro vermelho na mesa do café #Shorts",
+    "descricao": "Joaquim passou a vida na obra e lê no livro a própria história. Neto subiu na vida estudando e lê ali um insulto ao seu esforço. Os dois sabem o que é cansaço.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/bb47c7c0-80db-4efb-a764-047491171676?utm_source=youtube&utm_medium=short&utm_campaign=w52-o-livro-na-estante\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nNa sua família, quem venceu pelo esforço, e quem fez o mesmo esforço e ficou?",
+    "tags": [
+      "shorts",
+      "família",
+      "trabalho",
+      "mérito",
+      "esforço",
+      "pai e filho",
+      "desigualdade",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "localizations": {
+      "en": {
+        "title": "A red book on the breakfast table #Shorts",
+        "description": "Joaquim spent his life on construction sites and reads his own story in the book. His son Neto worked his way up and reads an insult to his effort.\n\nFictional characters. Script, narration and images made with the help of AI, under the editorial direction of Espelho Invertido.\n\nIn your family, who made it through effort, and who made the same effort and stayed behind?"
+      },
+      "es": {
+        "title": "Un libro rojo en la mesa del desayuno #Shorts",
+        "description": "Joaquim pasó la vida en la obra y lee en el libro su propia historia. Su hijo Neto subió estudiando y lee ahí un insulto a su esfuerzo.\n\nPersonajes ficticios. Guion, narración e imágenes hechos con ayuda de inteligencia artificial, bajo la dirección editorial de Espelho Invertido.\n\nEn tu familia, ¿quién salió adelante con esfuerzo y quién hizo el mismo esfuerzo y se quedó?"
+      }
+    },
+    "thumbnail": {
+      "titulo": "Um livro na mesa do café"
+    }
+  }
+}

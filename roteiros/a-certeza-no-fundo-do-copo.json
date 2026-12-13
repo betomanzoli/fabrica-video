@@ -1,0 +1,100 @@
+{
+  "titulo": "A Certeza no Fundo do Copo",
+  "formato": "short",
+  "chronicle_id": "0b87b437-b8bb-40eb-bffb-a329db4f19af",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "narrador",
+      "texto": "O laudo diz que a água do poço é segura. O gado adoeceu.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "ambos",
+        "titulo": "A água do poço"
+      }
+    },
+    {
+      "id": 2,
+      "voz": "narrador",
+      "texto": "Helena passou vinte anos em laboratório. Ela diz: recusar a medição padronizada por ressentimento é escolher o erro.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Helena, pesquisadora"
+      }
+    },
+    {
+      "id": 3,
+      "voz": "narrador",
+      "texto": "Matias viu o sítio do pai secar depois de um laudo que inocentava a mineradora. Ele calibra o próprio aparelho e mede: três vezes o limite.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Matias, conserta bombas d'água"
+      }
+    },
+    {
+      "id": 4,
+      "voz": "rafael",
+      "texto": "Helena diz que o aparelho não é credenciado. Os papéis se invertem: quem desconfiava da ciência mediu. Quem vivia de medir se apoiou no carimbo.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "rafael"
+      }
+    },
+    {
+      "id": 5,
+      "voz": "luisa",
+      "texto": "No concreto: quanto custa repetir a medição num laboratório credenciado? Menos que um rebanho.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "luisa"
+      }
+    },
+    {
+      "id": 6,
+      "voz": "narrador",
+      "texto": "Ninguém bebeu do copo. Se fosse o poço da sua casa, em quem você confiaria primeiro?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "Carimbo ou medição?"
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "O laudo diz que a água é segura. E o gado? #Shorts",
+    "descricao": "O relatório diz que a água do poço é segura. Matias, que conserta bombas, mede com o próprio aparelho e encontra outra coisa. Helena, pesquisadora, não aceita o número dele.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/0b87b437-b8bb-40eb-bffb-a329db4f19af?utm_source=youtube&utm_medium=short&utm_campaign=w52-a-certeza-no-fundo-do-copo\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nSe fosse o poço da sua casa, você confiaria no carimbo ou na medição do vizinho?",
+    "tags": [
+      "shorts",
+      "ciência",
+      "água",
+      "laudo",
+      "meio ambiente",
+      "confiança",
+      "método científico",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "localizations": {
+      "en": {
+        "title": "The report says the water is safe. And the cattle? #Shorts",
+        "description": "The official report says the well water is safe. Matias, who fixes pumps, measures it with his own meter and finds something else. Helena, a researcher, rejects his number.\n\nFictional characters. Script, narration and images made with the help of AI, under the editorial direction of Espelho Invertido.\n\nIf it were your own well, would you trust the stamp or your neighbor's measurement?"
+      },
+      "es": {
+        "title": "El informe dice que el agua es segura. ¿Y el ganado? #Shorts",
+        "description": "El informe oficial dice que el agua del pozo es segura. Matias, que arregla bombas, la mide con su propio aparato y encuentra otra cosa. Helena, investigadora, rechaza su número.\n\nPersonajes ficticios. Guion, narración e imágenes hechos con ayuda de inteligencia artificial, bajo la dirección editorial de Espelho Invertido.\n\nSi fuera el pozo de tu casa, ¿confiarías en el sello o en la medición del vecino?"
+      }
+    },
+    "thumbnail": {
+      "titulo": "A água do poço"
+    }
+  }
+}

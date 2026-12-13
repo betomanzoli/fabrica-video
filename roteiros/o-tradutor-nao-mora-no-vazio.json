@@ -1,0 +1,111 @@
+{
+  "titulo": "O Tradutor Não Mora no Vazio",
+  "formato": "short",
+  "chronicle_id": "be3779b5-2f72-46fb-b1c4-452cb2e94786",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "narrador",
+      "texto": "Uma pedra de moer milho chegou ao museu como objeto ritual.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "ambos",
+        "titulo": "Uma pedra de moer milho"
+      }
+    },
+    {
+      "id": 2,
+      "voz": "narrador",
+      "texto": "Aurélio, o tradutor, foi atrás: a pedra era da Dona Sinhá, e o verbete vinha de um viajante que nunca subiu o rio.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Aurélio, tradutor"
+      }
+    },
+    {
+      "id": 3,
+      "voz": "narrador",
+      "texto": "Iolanda, a curadora, queria uma sala neutra, onde os objetos falassem sozinhos.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Iolanda, curadora"
+      }
+    },
+    {
+      "id": 4,
+      "voz": "narrador",
+      "texto": "Kiko montou o catálogo. O campo só aceitava uma resposta: doméstico, ritual ou comercial. Não existia não se sabe.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Kiko, monta o catálogo"
+      }
+    },
+    {
+      "id": 5,
+      "voz": "rafael",
+      "texto": "Objeto nenhum fala sozinho. Alguém decide onde ele fica, o que fica ao lado dele e o que diz a etiqueta.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "rafael"
+      }
+    },
+    {
+      "id": 6,
+      "voz": "luisa",
+      "texto": "Teste prático: alguém perguntou à família da Dona Sinhá? Era a pergunta mais barata da exposição.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "luisa"
+      }
+    },
+    {
+      "id": 7,
+      "voz": "narrador",
+      "texto": "No fim, a etiqueta virou uso não determinado. Quantas certezas suas vieram de alguém que nunca esteve lá?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "Quem escreve a etiqueta?"
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "A pedra de moer milho virou objeto sagrado #Shorts",
+    "descricao": "A pedra que Dona Sinhá usava para moer milho chegou ao museu como objeto ritual. Aurélio, o tradutor, descobriu de onde veio a ideia: de alguém que nunca esteve lá.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/be3779b5-2f72-46fb-b1c4-452cb2e94786?utm_source=youtube&utm_medium=short&utm_campaign=w52-o-tradutor-nao-mora-no-vazio\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nQue certeza sua veio de alguém que nunca esteve lá?",
+    "tags": [
+      "shorts",
+      "museu",
+      "tradução",
+      "memória",
+      "história",
+      "viés",
+      "cultura",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "localizations": {
+      "en": {
+        "title": "A corn grinding stone became a sacred object #Shorts",
+        "description": "The stone Dona Sinhá used to grind corn arrived at the museum labeled a ritual object. Aurélio, the translator, found where the idea came from: someone who was never there.\n\nFictional characters. Script, narration and images made with the help of AI, under the editorial direction of Espelho Invertido.\n\nWhich of your certainties came from someone who was never there?"
+      },
+      "es": {
+        "title": "Una piedra de moler maíz se volvió objeto sagrado #Shorts",
+        "description": "La piedra que Dona Sinhá usaba para moler maíz llegó al museo como objeto ritual. Aurélio, el traductor, descubrió de dónde vino la idea: de alguien que nunca estuvo allí.\n\nPersonajes ficticios. Guion, narración e imágenes hechos con ayuda de inteligencia artificial, bajo la dirección editorial de Espelho Invertido.\n\n¿Qué certeza tuya vino de alguien que nunca estuvo allí?"
+      }
+    },
+    "thumbnail": {
+      "titulo": "Quem escreve a etiqueta?"
+    }
+  }
+}

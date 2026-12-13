@@ -1,0 +1,100 @@
+{
+  "titulo": "A Sombra Do Aparelho",
+  "formato": "short",
+  "chronicle_id": "bde6ff76-b8c3-4849-ab22-bcc309b33786",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "narrador",
+      "texto": "No celular do Cícero, passou de vinte minutos por eixo, a nota cai.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "ambos",
+        "titulo": "Vinte minutos por eixo"
+      }
+    },
+    {
+      "id": 2,
+      "voz": "narrador",
+      "texto": "Cícero diz: antes, o bico extra dependia de o capataz gostar da sua cara. O aplicativo não tem preconceito. Só lê dados.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Cícero, mecânico"
+      }
+    },
+    {
+      "id": 3,
+      "voz": "narrador",
+      "texto": "Rogério, o mestre, responde: patrão sem rosto é o pior. Não tem a quem reclamar, nem com quem negociar quando o gás sobe.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Rogério, mestre ferreiro"
+      }
+    },
+    {
+      "id": 4,
+      "voz": "rafael",
+      "texto": "O pai do Rogério perdeu os dedos numa prensa. O avô do Cícero viu a estação fechar. Cada um aprendeu a temer uma máquina diferente.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "rafael"
+      }
+    },
+    {
+      "id": 5,
+      "voz": "luisa",
+      "texto": "No concreto: quem escolheu os vinte minutos? Se ninguém na oficina sabe, o número é neutro mesmo?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "luisa"
+      }
+    },
+    {
+      "id": 6,
+      "voz": "narrador",
+      "texto": "Um vê justiça no número. O outro vê um chefe que ninguém encontra. Para você, quem manda no seu ritmo?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "Neutro ou sem rosto?"
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "Vinte minutos por eixo, ou a nota cai #Shorts",
+    "descricao": "Cícero acha o aplicativo mais justo que o capataz: não tem preconceito, só lê dados. Rogério, o mestre ferreiro, vê um patrão que ninguém consegue encontrar.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/bde6ff76-b8c3-4849-ab22-bcc309b33786?utm_source=youtube&utm_medium=short&utm_campaign=w52-a-sombra-do-aparelho\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nVocê prefere ser medido por um chefe que conhece ou por um número que ninguém explica?",
+    "tags": [
+      "shorts",
+      "trabalho",
+      "aplicativo",
+      "algoritmo",
+      "oficina",
+      "metas",
+      "gerações",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "localizations": {
+      "en": {
+        "title": "Twenty minutes per axle, or the score drops #Shorts",
+        "description": "Cícero thinks the app is fairer than the foreman: no prejudice, only data. Rogério, the master smith, sees a boss nobody can find.\n\nFictional characters. Script, narration and images made with the help of AI, under the editorial direction of Espelho Invertido.\n\nWould you rather be measured by a boss you know or by a number nobody explains?"
+      },
+      "es": {
+        "title": "Veinte minutos por eje, o baja la nota #Shorts",
+        "description": "Cícero cree que la aplicación es más justa que el capataz: sin prejuicios, solo datos. Rogério, el maestro herrero, ve un jefe que nadie encuentra.\n\nPersonajes ficticios. Guion, narración e imágenes hechos con ayuda de inteligencia artificial, bajo la dirección editorial de Espelho Invertido.\n\n¿Prefieres que te mida un jefe que conoces o un número que nadie explica?"
+      }
+    },
+    "thumbnail": {
+      "titulo": "Vinte minutos por eixo"
+    }
+  }
+}

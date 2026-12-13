@@ -1,0 +1,100 @@
+{
+  "titulo": "O Bronze da Discórdia",
+  "formato": "short",
+  "chronicle_id": "f3d4b69e-c453-4572-82f6-828881c270c5",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "narrador",
+      "texto": "Ela quer cobrir de preto a estátua do barão. O tio discorda.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "ambos",
+        "titulo": "A estátua do barão"
+      }
+    },
+    {
+      "id": 2,
+      "voz": "narrador",
+      "texto": "Letícia diz: esse homem mandou açoitar quem trabalhava nas fazendas dele. Estátua não é arquivo. Estátua é homenagem.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Letícia, professora de História"
+      }
+    },
+    {
+      "id": 3,
+      "voz": "narrador",
+      "texto": "Valdemar responde: meu pai me trazia aqui aos domingos. Trabalhou numa forja até ficar surdo e tinha orgulho desta cidade. Vocês cospem nisso também.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Valdemar, relojoeiro"
+      }
+    },
+    {
+      "id": 4,
+      "voz": "rafael",
+      "texto": "Quem mandou erguer aquele bronze não pensava no avô maquinista do Valdemar, nem na tataravó da Letícia. Pensava em mostrar quem mandava.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "rafael"
+      }
+    },
+    {
+      "id": 5,
+      "voz": "luisa",
+      "texto": "Teste prático: o avô e a tataravó têm placa nesta praça? Se não têm, o que falta: tirar uma estátua ou acrescentar nomes?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "luisa"
+      }
+    },
+    {
+      "id": 6,
+      "voz": "narrador",
+      "texto": "No fim, os dois combinam escrever uma placa sobre quem carregou as pedras. Que nome você poria na primeira linha?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "Tirar ou acrescentar?"
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "Cobrir a estátua do barão ou não? #Shorts",
+    "descricao": "Letícia quer cobrir de preto a estátua de um barão do café. Valdemar, o tio, vê ali o orgulho do pai, que trabalhou a vida inteira perto da ferrovia. Os dois têm família nessa história.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/f3d4b69e-c453-4572-82f6-828881c270c5?utm_source=youtube&utm_medium=short&utm_campaign=w52-o-bronze-da-discordia\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nNa praça da sua cidade, quem tem estátua e quem ficou sem nome?",
+    "tags": [
+      "shorts",
+      "história",
+      "memória",
+      "estátua",
+      "monumento",
+      "escravidão",
+      "família",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "localizations": {
+      "en": {
+        "title": "Cover the baron's statue or not? #Shorts",
+        "description": "Letícia wants to cover the statue of a coffee baron in black. Her uncle Valdemar sees in it his father's pride. Both have family in this story.\n\nFictional characters. Script, narration and images made with the help of AI, under the editorial direction of Espelho Invertido.\n\nIn your town square, who has a statue and who was left without a name?"
+      },
+      "es": {
+        "title": "¿Cubrir la estatua del barón o no? #Shorts",
+        "description": "Letícia quiere cubrir de negro la estatua de un barón del café. Su tío Valdemar ve ahí el orgullo de su padre. Los dos tienen familia en esta historia.\n\nPersonajes ficticios. Guion, narración e imágenes hechos con ayuda de inteligencia artificial, bajo la dirección editorial de Espelho Invertido.\n\nEn la plaza de tu ciudad, ¿quién tiene estatua y quién se quedó sin nombre?"
+      }
+    },
+    "thumbnail": {
+      "titulo": "A estátua do barão"
+    }
+  }
+}
