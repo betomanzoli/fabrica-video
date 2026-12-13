@@ -1,0 +1,100 @@
+{
+  "titulo": "O Arquivo da Memória Apagada",
+  "formato": "short",
+  "chronicle_id": "8e61cafd-34a3-4ff6-90fd-4e72d1c806f5",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "narrador",
+      "texto": "O sistema fez uma limpeza. Sumiram quase três mil reclamações.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "ambos",
+        "titulo": "Quem apagou as reclamações?"
+      }
+    },
+    {
+      "id": 2,
+      "voz": "narrador",
+      "texto": "Tiago, o estagiário, diz: isso era prova. A máquina jogou fora porque nós ensinamos que reclamação é lixo.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Tiago, estagiário"
+      }
+    },
+    {
+      "id": 3,
+      "voz": "narrador",
+      "texto": "Débora, a gerente, responde: empresa não é museu. Se a migração atrasar, a equipe inteira vai para a rua.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Débora, 32, gerente"
+      }
+    },
+    {
+      "id": 4,
+      "voz": "rafael",
+      "texto": "Antes da tela, o papel ia para o fogo. E ninguém perguntava se o fogo era culpado. Perguntava quem mandou empilhar.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "rafael"
+      }
+    },
+    {
+      "id": 5,
+      "voz": "luisa",
+      "texto": "Teste prático: se o sistema tivesse apagado os elogios, alguém teria chamado de limpeza?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "luisa"
+      }
+    },
+    {
+      "id": 6,
+      "voz": "narrador",
+      "texto": "Tiago quer recuperar as reclamações. Débora quer a migração no prazo. Na sua mesa, o que vem primeiro: a prova ou o prazo?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "A prova ou o prazo?"
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "Quem apagou três mil reclamações? #Shorts",
+    "descricao": "Tiago diz que era prova. Débora diz que empresa não é museu. Os dois têm algo a perder quando a barra chega em cem por cento.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/8e61cafd-34a3-4ff6-90fd-4e72d1c806f5?utm_source=youtube&utm_medium=short&utm_campaign=w50-memoria-apagada\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nSe guardar a prova custasse o emprego da equipe, o que você faria?",
+    "tags": [
+      "shorts",
+      "inteligência artificial",
+      "algoritmo",
+      "ética",
+      "trabalho",
+      "dados",
+      "empresa",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "localizations": {
+      "en": {
+        "title": "The machine deleted 3,000 complaints. Whose fault is it? #Shorts",
+        "description": "Tiago says it was evidence. Débora says a company is not a museum. Both have something to lose.\n\nFictional characters. Script, narration and images made with the help of AI, under the editorial direction of Espelho Invertido.\n\nIf keeping the evidence cost your team their jobs, what would you do?"
+      },
+      "es": {
+        "title": "La máquina borró tres mil quejas. ¿De quién es la culpa? #Shorts",
+        "description": "Tiago dice que eran pruebas. Débora dice que una empresa no es un museo. Los dos tienen algo que perder.\n\nPersonajes ficticios. Guion, narración e imágenes hechos con ayuda de inteligencia artificial, bajo la dirección editorial de Espelho Invertido.\n\nSi guardar la prueba costara el empleo de tu equipo, ¿qué harías?"
+      }
+    },
+    "thumbnail": {
+      "titulo": "Quem apagou as reclamações?"
+    }
+  }
+}
