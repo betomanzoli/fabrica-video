@@ -1,0 +1,103 @@
+{
+  "titulo": "O Relógio da Linha Torta",
+  "formato": "short",
+  "chronicle_id": "0c3ed8d0-908c-4ca7-99be-6a577026c8e2",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "narrador",
+      "texto": "Tiago desliga a empilhadeira e senta. O encarregado olha o cronômetro.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "ambos",
+        "titulo": "Quinze minutos sentado"
+      }
+    },
+    {
+      "id": 2,
+      "voz": "narrador",
+      "texto": "Tiago diz: foram quatro horas descarregando ferro. Meu pai perdeu a audição esperando a máquina ter calma. Eu não vou perder a coluna.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Tiago, operador"
+      }
+    },
+    {
+      "id": 3,
+      "voz": "narrador",
+      "texto": "Mauro responde: a sua pausa de agora é o corte de três vagas no mês que vem. A regra protege você também.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Mauro, encarregado"
+      }
+    },
+    {
+      "id": 4,
+      "voz": "rafael",
+      "texto": "Os dois aprenderam isso em casa. Um viu o pai adoecer trabalhando. O outro viu o pai quebrar confiando.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "rafael"
+      }
+    },
+    {
+      "id": 5,
+      "voz": "luisa",
+      "texto": "No concreto: quem paga o atraso do caminhão, e quem paga a dor nas costas? É a mesma pessoa?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "luisa"
+      }
+    },
+    {
+      "id": 6,
+      "voz": "narrador",
+      "texto": "Descanso é direito, combinado ou favor? Diga a primeira palavra que veio, e quem ensinou ela a você.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "Direito, combinado ou favor?"
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "Quinze minutos sentado. Três empregos? #Shorts",
+    "descricao": "Para Tiago, é o corpo pedindo ar. Para Mauro, é o emprego de todo mundo em risco. O mesmo relógio, duas contas.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/0c3ed8d0-908c-4ca7-99be-6a577026c8e2?utm_source=youtube&utm_medium=short&utm_campaign=w50-relogio-linha-torta\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nDescanso é direito, combinado ou favor? E quem te ensinou isso?",
+    "tags": [
+      "shorts",
+      "trabalho",
+      "descanso",
+      "jornada de trabalho",
+      "chefe",
+      "saúde do trabalhador",
+      "logística",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "localizations": {
+      "en": {
+        "title": "He sat down for 15 minutes. His boss counted three jobs #Shorts",
+        "description": "For Tiago, it is his body asking for air. For Mauro, it is everyone’s job at risk. One clock, two bills.\n\nFictional characters. Script, narration and images made with the help of AI, under the editorial direction of Espelho Invertido.\n\nIs rest a right, a deal or a favor? And who taught you that?"
+      },
+      "es": {
+        "title": "Se sentó quince minutos. Su jefe contó tres empleos #Shorts",
+        "description": "Para Tiago, es el cuerpo pidiendo aire. Para Mauro, es el empleo de todos en riesgo. Un reloj, dos cuentas.\n\nPersonajes ficticios. Guion, narración e imágenes hechos con ayuda de inteligencia artificial, bajo la dirección editorial de Espelho Invertido.\n\n¿El descanso es un derecho, un acuerdo o un favor? ¿Y quién te lo enseñó?"
+      }
+    },
+    "thumbnail": {
+      "titulo": "Quinze minutos sentado"
+    }
+  },
+  "visual": {
+    "objeto": "capacete"
+  }
+}

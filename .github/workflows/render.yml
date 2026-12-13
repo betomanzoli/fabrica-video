@@ -1,0 +1,64 @@
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      roteiro:
+        description: "Caminho do roteiro.json dentro de roteiros/ (ex.: roteiros/relogio-linha-torta.json)"
+        required: true
+        default: roteiros/relogio-linha-torta.json
+      vertical:
+        description: "Formato vertical 1080x1920 (Shorts)"
+        type: boolean
+        default: true
+permissions:
+  contents: read
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ROTEIRO: ${{ inputs.roteiro }}
+      VERTICAL: ${{ inputs.vertical }}
+      FONTCONFIG_FILE: /etc/fonts/fonts.conf
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: conferir o caminho do roteiro
+        run: |
+          case "$ROTEIRO" in
+            roteiros/*.json) ;;
+            *) echo "roteiro precisa estar em roteiros/ e terminar em .json"; exit 1 ;;
+          esac
+          case "$ROTEIRO" in *..*) echo "caminho invalido"; exit 1 ;; esac
+          test -f "$ROTEIRO" || { echo "roteiro nao encontrado"; exit 1; }
+          echo "roteiro ok"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: dependencias
+        working-directory: tools/content-factory
+        run: |
+          python -m pip install -q -r requirements.txt
+          npm install --no-audit --no-fund --loglevel=error
+          echo "dependencias ok"
+      - name: render
+        run: |
+          NOME="$(basename "$ROTEIRO" .json)"
+          echo "NOME=$NOME" >> "$GITHUB_ENV"
+          FLAG=""
+          if [ "$VERTICAL" = "true" ]; then FLAG="--vertical"; fi
+          node tools/content-factory/run.mjs all --roteiro "$ROTEIRO" --out "saida/$NOME" $FLAG
+          mv "saida/$NOME/video.mp4" "saida/$NOME.mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ env.NOME }}
+          path: saida/${{ env.NOME }}.mp4
+          retention-days: 3
+          if-no-files-found: error
