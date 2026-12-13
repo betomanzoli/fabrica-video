@@ -1,8 +1,16 @@
 // draw.mjs — primitivas de desenho compartilhadas (fundo, ruído, marca d'água,
 // layouts de slide) usando @napi-rs/canvas com fontes do sistema Windows.
-import { createCanvas, loadImage } from '@napi-rs/canvas';
+import { createCanvas, loadImage, GlobalFonts } from '@napi-rs/canvas';
 import { fileURLToPath } from 'node:url';
 import { BRAND, fitText } from './util.mjs';
+
+// Cópia pública: no runner Linux não existem Segoe UI nem Georgia e o canvas não
+// desenha texto nenhum. Registra fontes livres (listas em FONTE_SANS / FONTE_SERIF,
+// separadas por ":") com esses mesmos nomes; no Windows nada muda.
+for (const [alias, env] of [['Segoe UI', 'FONTE_SANS'], ['Georgia', 'FONTE_SERIF']]) {
+  if (GlobalFonts.has(alias)) continue;
+  for (const arq of (process.env[env] || '').split(':').filter(Boolean)) GlobalFonts.registerFromPath(arq, alias);
+}
 
 export { createCanvas, loadImage };
 

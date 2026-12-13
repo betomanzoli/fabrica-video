@@ -42,6 +42,25 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: fontes livres no lugar de Segoe UI e Georgia
+        run: |
+          sudo apt-get -qq update >/dev/null
+          sudo apt-get -qq install -y fonts-open-sans fonts-dejavu-core fonts-dejavu-extra >/dev/null
+          SANS="$(find /usr/share/fonts -iname 'OpenSans*.ttf' | sort | tr '\n' ':')"
+          [ -n "$SANS" ] || SANS="$(find /usr/share/fonts -iname 'DejaVuSans*.ttf' ! -iname '*Condensed*' | sort | tr '\n' ':')"
+          SERIF="$(find /usr/share/fonts -iname 'DejaVuSerif*.ttf' ! -iname '*Condensed*' | sort | tr '\n' ':')"
+          echo "FONTE_SANS=$SANS" >> "$GITHUB_ENV"
+          echo "FONTE_SERIF=$SERIF" >> "$GITHUB_ENV"
+          mkdir -p ~/.config/fontconfig
+          cat > ~/.config/fontconfig/fonts.conf <<'XML'
+          <?xml version="1.0"?>
+          <!DOCTYPE fontconfig SYSTEM "fonts.dtd">
+          <fontconfig>
+            <alias binding="same"><family>Segoe UI</family><prefer><family>Open Sans</family></prefer></alias>
+            <alias binding="same"><family>Georgia</family><prefer><family>DejaVu Serif</family></prefer></alias>
+          </fontconfig>
+          XML
+          echo "fontes: sans=$(echo "$SANS" | tr ':' '\n' | grep -c .) serif=$(echo "$SERIF" | tr ':' '\n' | grep -c .)"
       - name: dependencias
         working-directory: tools/content-factory
         run: |
