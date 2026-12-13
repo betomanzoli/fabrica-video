@@ -1,0 +1,25 @@
+name: teste-voz
+# Teste isolado (P4-259), pedido pelo dono em 13/12/2026: voz do Kokoro
+# (hexgrad/kokoro, Apache-2.0) em pt-BR. Sem segredos, só leitura do repo,
+# saída como artefato por 3 dias. Nada roda no PC.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update -q && sudo apt-get install -y -q espeak-ng
+      - run: python -m pip install -q "kokoro==0.9.4" soundfile
+      - run: python teste-voz/gerar.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: teste-voz
+          path: teste-voz/saida/
+          retention-days: 3
