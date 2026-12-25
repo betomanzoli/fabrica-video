@@ -73,6 +73,44 @@ export const OBJETOS = {
     c.moveTo(-74, 30); c.quadraticCurveTo(-74, -66, 0, -70); c.quadraticCurveTo(74, -66, 74, 30);
     c.roundRect(-96, 30, 192, 22, 8); c.rect(-16, -70, 32, 46); linha(c, -44, -52, -44, 30); linha(c, 44, -52, 44, 30);
   },
+  // 25/12: um objeto próprio para cada peça do lote de 29/12 em diante
+  copo(c) {
+    linha(c, -56, -90, 56, -90, 42, 90, -42, 90, -56, -90); linha(c, -49, -10, -20, -20, 20, 0, 49, -10);
+  },
+  engrenagem(c) {
+    for (let i = 0; i < 40; i++) { const a = (i * Math.PI) / 20; const r = i % 4 < 2 ? 94 : 72; const x = Math.cos(a) * r, y = Math.sin(a) * r; if (i) c.lineTo(x, y); else c.moveTo(x, y); }
+    c.closePath(); circulo(c, 0, 0, 30);
+  },
+  bigorna(c) {
+    linha(c, -60, -50, 88, -50, 88, -16, 34, -8, 24, 28, 60, 48, 60, 72, -60, 72, -60, 48, -24, 28, -34, -6, -60, -14);
+    c.quadraticCurveTo(-92, -22, -98, -46); c.lineTo(-60, -50);
+  },
+  estatua(c) {
+    c.rect(-58, 34, 116, 58); c.rect(-70, 22, 140, 12); circulo(c, 0, -62, 28);
+    c.moveTo(-52, 22); c.quadraticCurveTo(-50, -22, -14, -26); c.lineTo(14, -26); c.quadraticCurveTo(50, -22, 52, 22);
+    c.rect(-32, 52, 64, 20);
+  },
+  megafone(c) {
+    linha(c, -78, -24, -34, -24, 62, -74, 62, 66, -34, 20, -78, 20, -78, -24); linha(c, -34, -24, -34, 20);
+    linha(c, -62, 20, -48, 78, -22, 78, -34, 20); linha(c, 78, -34, 96, -46); linha(c, 80, -4, 98, -4); linha(c, 78, 26, 96, 38);
+  },
+  pilao(c) {
+    c.moveTo(-80, -14); c.lineTo(80, -14); c.quadraticCurveTo(76, 62, 34, 70); c.lineTo(44, 90); c.lineTo(-44, 90); c.lineTo(-34, 70); c.quadraticCurveTo(-76, 62, -80, -14);
+    linha(c, -6, -14, 34, -94, 60, -82, 26, -14);
+  },
+  xicara(c) {
+    c.moveTo(-66, -30); c.lineTo(50, -30); c.quadraticCurveTo(48, 50, 14, 56); c.lineTo(-30, 56); c.quadraticCurveTo(-64, 50, -66, -30);
+    c.moveTo(48, -16); c.quadraticCurveTo(92, -18, 82, 14); c.quadraticCurveTo(74, 36, 40, 32); c.roundRect(-86, 66, 156, 12, 6);
+    for (const x of [-34, -8, 18]) { c.moveTo(x, -44); c.quadraticCurveTo(x - 14, -60, x, -72); c.quadraticCurveTo(x + 12, -84, x, -96); }
+  },
+  balde(c) {
+    linha(c, -70, -26, 70, -26, 50, 90, -50, 90, -70, -26); linha(c, -65, 4, 65, 4);
+    c.moveTo(-70, -26); c.quadraticCurveTo(0, -152, 70, -26);
+  },
+  pneu(c) {
+    circulo(c, 0, 0, 94); circulo(c, 0, 0, 58); circulo(c, 0, 0, 14);
+    for (let i = 0; i < 5; i++) { const a = (i * 2 * Math.PI) / 5 - Math.PI / 2; linha(c, Math.cos(a) * 14, Math.sin(a) * 14, Math.cos(a) * 58, Math.sin(a) * 58); }
+  },
 };
 
 /** Desenha o objeto centrado em (cx, cy); `tam` é a altura total em pixels. */
