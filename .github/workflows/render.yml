@@ -10,6 +10,10 @@ on:
         description: "Formato vertical 1080x1920 (Shorts)"
         type: boolean
         default: true
+      voz:
+        description: "Voz pronta cifrada (ex.: vozes/nome.tar.gpg); vazio = sem voz pronta"
+        required: false
+        default: ""
 permissions:
   contents: read
 concurrency:
@@ -22,6 +26,7 @@ jobs:
     env:
       ROTEIRO: ${{ inputs.roteiro }}
       VERTICAL: ${{ inputs.vertical }}
+      VOZ: ${{ inputs.voz }}
       FONTCONFIG_FILE: /etc/fonts/fonts.conf
     steps:
       - uses: actions/checkout@v4
@@ -67,17 +72,33 @@ jobs:
           python -m pip install -q -r requirements.txt
           npm install --no-audit --no-fund --loglevel=error
           echo "dependencias ok"
+      - name: abrir a voz pronta
+        if: inputs.voz != ''
+        env:
+          SENHA: ${{ secrets.RENDER_SENHA }}
+        run: |
+          case "$VOZ" in *..*) echo "caminho invalido"; exit 1 ;; vozes/*.tar.gpg) ;; *) echo "voz precisa estar em vozes/"; exit 1 ;; esac
+          mkdir -p voz-pronta
+          printf '%s' "$SENHA" | gpg --batch --quiet --pinentry-mode loopback --passphrase-fd 0 -d "$VOZ" | tar -x -C voz-pronta
+          ls voz-pronta | wc -l
       - name: render
+        env:
+          SENHA: ${{ secrets.RENDER_SENHA }}
         run: |
           NOME="$(basename "$ROTEIRO" .json)"
           echo "NOME=$NOME" >> "$GITHUB_ENV"
           FLAG=""
           if [ "$VERTICAL" = "true" ]; then FLAG="--vertical"; fi
+          if [ -n "$VOZ" ]; then FLAG="$FLAG --voz-pronta voz-pronta"; fi
           node tools/content-factory/run.mjs all --roteiro "$ROTEIRO" --out "saida/$NOME" $FLAG
-          mv "saida/$NOME/video.mp4" "saida/$NOME.mp4"
+          if [ -n "$VOZ" ]; then
+            printf '%s' "$SENHA" | gpg --batch --quiet --pinentry-mode loopback --passphrase-fd 0 --cipher-algo AES256 -c -o "saida/$NOME.mp4.gpg" "saida/$NOME/video.mp4"
+          else
+            mv "saida/$NOME/video.mp4" "saida/$NOME.mp4"
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: video-${{ env.NOME }}
-          path: saida/${{ env.NOME }}.mp4
+          path: saida/${{ env.NOME }}.mp4*
           retention-days: 3
           if-no-files-found: error

@@ -94,7 +94,8 @@ export function loadRoteiro(p) {
     if (typeof cena.texto !== 'string' || !cena.texto.trim()) {
       throw new Error(`Cena ${cena.id}: "texto" vazio`);
     }
-    if (!VOZES.includes(cena.voz)) {
+    // 28/12/2026: personagem com voz própria entra pelo "elenco" do roteiro
+    if (!VOZES.includes(cena.voz) && !Object.hasOwn(roteiro.elenco || {}, cena.voz)) {
       throw new Error(`Cena ${cena.id}: "voz" deve ser ${VOZES.join('|')}, veio "${cena.voz}"`);
     }
     if (!cena.visual || typeof cena.visual !== 'object') {

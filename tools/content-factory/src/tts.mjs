@@ -57,6 +57,19 @@ async function sintetizarCena(cena, audioDir) {
   throw new Error(`TTS falhou na cena ${cena.id} apos ${TENTATIVAS} tentativas: ${lastErr.message}`);
 }
 
+/** Voz gerada fora (cena-<id>.wav|mp3 + cena-<id>.words.json com { palavras: [{ t, inicio, fim }] }), no formato da fábrica. */
+export async function usarVozPronta(cena, pasta, audioDir) {
+  const origem = ['wav', 'mp3'].map((e) => path.join(pasta, `cena-${cena.id}.${e}`)).find((f) => fs.existsSync(f));
+  const tempos = path.join(pasta, `cena-${cena.id}.words.json`);
+  if (!origem || !fs.existsSync(tempos)) throw new Error(`Cena ${cena.id}: faltam o áudio ou os tempos em ${pasta}`);
+  if (!readJson(tempos).palavras?.length) throw new Error(`Cena ${cena.id}: tempos sem palavras`);
+  const mp3 = path.join(audioDir, `cena-${cena.id}.mp3`);
+  await ffmpeg(['-y', '-i', origem, '-ar', '24000', '-ac', '1', '-c:a', 'libmp3lame', '-b:a', '48k', mp3]);
+  const boundaries = path.join(audioDir, `cena-${cena.id}.words.json`);
+  if (path.resolve(boundaries) !== tempos) fs.copyFileSync(tempos, boundaries);
+  return { mp3, boundaries };
+}
+
 export async function main(args) {
   const roteiro = loadRoteiro(args.roteiro);
   const out = outDir(args);
@@ -64,8 +77,10 @@ export async function main(args) {
 
   // 1) sintetiza cada cena
   const arquivos = [];
+  const prontas = args['voz-pronta'] ? path.resolve(args['voz-pronta']) : null;
+  if (!prontas && !args['voz-antiga']) throw new Error('voz Edge aposentada: use --voz-pronta <pasta>');
   for (const cena of roteiro.cenas) {
-    const r = await sintetizarCena(cena, audioDir);
+    const r = prontas ? await usarVozPronta(cena, prontas, audioDir) : await sintetizarCena(cena, audioDir);
     arquivos.push({ cena, ...r });
     log(`audio ok: cena-${cena.id}.mp3 (voz=${cena.voz})`);
   }
