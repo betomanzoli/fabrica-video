@@ -121,7 +121,7 @@ export function drawGente(ctx, W, H, cena) {
   } else if (plano === 'porta') {
     ctx.fillStyle = '#24405c'; ctx.fillRect(0, 0, W, H); tampo(ctx, W, H, y);
     const px = W * 0.31; const pw = W * 0.38; const py = H * 0.33;
-    ctx.fillStyle = '#f7d98a'; ctx.beginPath(); ctx.moveTo(px, y + 7); ctx.lineTo(px + pw * 0.55, y + 7); ctx.lineTo(px + pw * 0.2, H * 0.775); ctx.lineTo(px - pw * 0.75, H * 0.775); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = '#f7d98a'; ctx.beginPath(); ctx.moveTo(px, y + 7); ctx.lineTo(px + pw * 0.55, y + 7); ctx.lineTo(px + pw * 0.2, H * 0.75); ctx.lineTo(px - pw * 0.75, H * 0.75); ctx.closePath(); ctx.fill();
     ctx.fillRect(px, py, pw, y - py); ctx.beginPath(); ctx.rect(px, py, pw, y - py); traco(ctx, 16);
     forma(ctx, '#a5552b', 10, (k) => { k.moveTo(px + pw, py); k.lineTo(px + pw * 0.5, py + H * 0.02); k.lineTo(px + pw * 0.5, y + H * 0.018); k.lineTo(px + pw, y); k.closePath(); });
     for (const f of [0.1, 0.55]) forma(ctx, '#8c4522', 7, (k) => { const alt = (y - py) * 0.34; k.moveTo(px + pw * 0.93, py + (y - py) * f + 8); k.lineTo(px + pw * 0.58, py + (y - py) * f + 22); k.lineTo(px + pw * 0.58, py + (y - py) * f + alt + 14); k.lineTo(px + pw * 0.93, py + (y - py) * f + alt); k.closePath(); });
