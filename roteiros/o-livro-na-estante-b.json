@@ -12,7 +12,26 @@
         "kicker": "Espelho Invertido",
         "lado": "ambos",
         "titulo": "Um livro na mesa da cozinha",
-        "objeto": "livro"
+        "objeto": "livro",
+        "gente": {
+          "esq": {
+            "pele": "#a8693f",
+            "cabelo": "#d9d4ca",
+            "corte": "curto",
+            "roupa": "#3f6b8c",
+            "idade": 60,
+            "barba": "bigode",
+            "chapeu": "capacete"
+          },
+          "dir": {
+            "pele": "#c08457",
+            "cabelo": "#2b1c14",
+            "corte": "curto",
+            "roupa": "#f3ead8",
+            "idade": 30,
+            "oculos": true
+          }
+        }
       }
     },
     {
@@ -24,7 +43,26 @@
         "kicker": "Espelho Invertido",
         "lado": "esq",
         "rotulo": "Joaquim, mestre de obras",
-        "objeto": "livro"
+        "objeto": "livro",
+        "gente": {
+          "esq": {
+            "pele": "#a8693f",
+            "cabelo": "#d9d4ca",
+            "corte": "curto",
+            "roupa": "#3f6b8c",
+            "idade": 60,
+            "barba": "bigode",
+            "chapeu": "capacete"
+          },
+          "dir": {
+            "pele": "#c08457",
+            "cabelo": "#2b1c14",
+            "corte": "curto",
+            "roupa": "#f3ead8",
+            "idade": 30,
+            "oculos": true
+          }
+        }
       },
       "emocao": "orgulhoso, segurando a emoção"
     },
@@ -37,7 +75,26 @@
         "kicker": "Espelho Invertido",
         "lado": "dir",
         "rotulo": "Neto, analista",
-        "objeto": "livro"
+        "objeto": "livro",
+        "gente": {
+          "esq": {
+            "pele": "#a8693f",
+            "cabelo": "#d9d4ca",
+            "corte": "curto",
+            "roupa": "#3f6b8c",
+            "idade": 60,
+            "barba": "bigode",
+            "chapeu": "capacete"
+          },
+          "dir": {
+            "pele": "#c08457",
+            "cabelo": "#2b1c14",
+            "corte": "curto",
+            "roupa": "#f3ead8",
+            "idade": 30,
+            "oculos": true
+          }
+        }
       },
       "emocao": "ferido, respeitando o pai"
     },
@@ -49,7 +106,26 @@
         "tipo": "mesa",
         "kicker": "Espelho Invertido",
         "lente": "rafael",
-        "objeto": "livro"
+        "objeto": "livro",
+        "gente": {
+          "esq": {
+            "pele": "#a8693f",
+            "cabelo": "#d9d4ca",
+            "corte": "curto",
+            "roupa": "#3f6b8c",
+            "idade": 60,
+            "barba": "bigode",
+            "chapeu": "capacete"
+          },
+          "dir": {
+            "pele": "#c08457",
+            "cabelo": "#2b1c14",
+            "corte": "curto",
+            "roupa": "#f3ead8",
+            "idade": 30,
+            "oculos": true
+          }
+        }
       }
     },
     {
@@ -60,7 +136,26 @@
         "tipo": "mesa",
         "kicker": "Espelho Invertido",
         "lente": "luisa",
-        "objeto": "livro"
+        "objeto": "livro",
+        "gente": {
+          "esq": {
+            "pele": "#a8693f",
+            "cabelo": "#d9d4ca",
+            "corte": "curto",
+            "roupa": "#3f6b8c",
+            "idade": 60,
+            "barba": "bigode",
+            "chapeu": "capacete"
+          },
+          "dir": {
+            "pele": "#c08457",
+            "cabelo": "#2b1c14",
+            "corte": "curto",
+            "roupa": "#f3ead8",
+            "idade": 30,
+            "oculos": true
+          }
+        }
       }
     },
     {
@@ -72,7 +167,27 @@
         "kicker": "Espelho Invertido",
         "lado": "nenhum",
         "titulo": "Mérito ou porta aberta?",
-        "objeto": "livro"
+        "objeto": "livro",
+        "gente": {
+          "esq": {
+            "pele": "#a8693f",
+            "cabelo": "#d9d4ca",
+            "corte": "curto",
+            "roupa": "#3f6b8c",
+            "idade": 60,
+            "barba": "bigode",
+            "chapeu": "capacete"
+          },
+          "dir": {
+            "pele": "#c08457",
+            "cabelo": "#2b1c14",
+            "corte": "curto",
+            "roupa": "#f3ead8",
+            "idade": 30,
+            "oculos": true
+          }
+        },
+        "plano": "porta"
       }
     }
   ],

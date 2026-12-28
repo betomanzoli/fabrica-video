@@ -6,6 +6,7 @@ import path from 'node:path';
 import { ensureDir, loadRoteiro, outDir, log } from './util.mjs';
 import { createCanvas, drawBackground, drawWatermark, drawSlideContent, personaColor, carregarSelo } from './draw.mjs';
 import { drawMesa } from './mesa.mjs';
+import { drawGente } from './gente.mjs';
 
 export async function main(args) {
   const roteiro = loadRoteiro(args.roteiro);
@@ -20,7 +21,9 @@ export async function main(args) {
     const photo = null;
     const canvas = createCanvas(W, H);
     const ctx = canvas.getContext('2d');
-    if (cena.visual.tipo === 'mesa') {
+    if (cena.visual.gente) {
+      drawGente(ctx, W, H, cena);
+    } else if (cena.visual.tipo === 'mesa') {
       drawMesa(ctx, W, H, cena); // desenha o próprio fundo dividido
     } else {
       drawBackground(ctx, W, H, { photo, glowColor: personaColor(cena.voz) });

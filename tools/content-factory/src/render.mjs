@@ -100,6 +100,7 @@ export async function main(args) {
     '-i', 'audio/full.mp3',
     ...filtro,
     '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p',
+    '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000',
     '-c:a', 'aac', '-b:a', '192k',
     '-movflags', '+faststart',
     '-shortest',
