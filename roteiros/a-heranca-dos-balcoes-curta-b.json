@@ -1,0 +1,169 @@
+{
+  "titulo": "A Herança dos Balcões",
+  "formato": "short",
+  "chronicle_id": "98946d7c-bc8d-4f04-b84e-0385a2e1baf5",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "romeu",
+      "texto": "Meu pai levantou essas paredes sem dever a banco nem esperar favor. O que constrói a vida é o suor de cada um.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Romeu, retificador",
+        "objeto": "engrenagem",
+        "gente": {
+          "esq": {
+            "pele": "#d9a37c",
+            "cabelo": "#6f665e",
+            "corte": "calvo",
+            "roupa": "#2f4d6b",
+            "idade": 55,
+            "barba": "cheia"
+          },
+          "dir": {
+            "pele": "#dba882",
+            "cabelo": "#5a2f1c",
+            "corte": "longo",
+            "roupa": "#e8c25a",
+            "idade": 22,
+            "mulher": true
+          }
+        }
+      },
+      "emocao": "orgulhoso, quase desafiando"
+    },
+    {
+      "id": 2,
+      "voz": "clara",
+      "texto": "O vô ganhou o terreno porque o prefeito deu lotes aos compadres. E o tio Geraldo morreu sem aposentadoria.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Clara, 22, formada",
+        "objeto": "engrenagem",
+        "gente": {
+          "esq": {
+            "pele": "#d9a37c",
+            "cabelo": "#6f665e",
+            "corte": "calvo",
+            "roupa": "#2f4d6b",
+            "idade": 55,
+            "barba": "cheia"
+          },
+          "dir": {
+            "pele": "#dba882",
+            "cabelo": "#5a2f1c",
+            "corte": "longo",
+            "roupa": "#e8c25a",
+            "idade": 22,
+            "mulher": true
+          }
+        }
+      },
+      "emocao": "convicta, com carinho pelo pai"
+    },
+    {
+      "id": 3,
+      "voz": "luisa",
+      "texto": "Conte a história da sua família sem a palavra sorte e sem a palavra sistema. O que ficou faltando?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "luisa",
+        "objeto": "engrenagem",
+        "gente": {
+          "esq": {
+            "pele": "#d9a37c",
+            "cabelo": "#6f665e",
+            "corte": "calvo",
+            "roupa": "#2f4d6b",
+            "idade": 55,
+            "barba": "cheia"
+          },
+          "dir": {
+            "pele": "#dba882",
+            "cabelo": "#5a2f1c",
+            "corte": "longo",
+            "roupa": "#e8c25a",
+            "idade": 22,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "voz": "narrador",
+      "texto": "Romeu vê o suor. Clara vê a estrutura. Na história da sua família, o que pesou mais?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "Suor, sorte ou os dois?",
+        "objeto": "engrenagem",
+        "gente": {
+          "esq": {
+            "pele": "#d9a37c",
+            "cabelo": "#6f665e",
+            "corte": "calvo",
+            "roupa": "#2f4d6b",
+            "idade": 55,
+            "barba": "cheia"
+          },
+          "dir": {
+            "pele": "#dba882",
+            "cabelo": "#5a2f1c",
+            "corte": "longo",
+            "roupa": "#e8c25a",
+            "idade": 22,
+            "mulher": true
+          }
+        },
+        "plano": "objeto"
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "O avô venceu sozinho? A avó responde #Shorts",
+    "descricao": "Romeu acha que o pai venceu só com o próprio braço. Clara, a filha, lembra do terreno que veio de um favor e do tio que morreu sem aposentadoria. A avó conhece os dois lados.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/98946d7c-bc8d-4f04-b84e-0385a2e1baf5?utm_source=youtube&utm_medium=short&utm_campaign=w52-a-heranca-dos-balcoes\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nNa sua família, o que pesou mais: o esforço, a sorte ou a ajuda de alguém?",
+    "tags": [
+      "shorts",
+      "família",
+      "herança",
+      "trabalho",
+      "mérito",
+      "gerações",
+      "memória",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "localizations": {
+      "en": {
+        "title": "Did grandpa make it alone? Grandma answers #Shorts",
+        "description": "Romeu believes his father made it with his own hands alone. His daughter Clara remembers the plot that came from a favor and the uncle who died without a pension. Grandma knows both sides.\n\nFictional characters. Script, narration and images made with the help of AI, under the editorial direction of Espelho Invertido.\n\nIn your family, what weighed more: effort, luck or someone's help?"
+      },
+      "es": {
+        "title": "¿El abuelo salió adelante solo? La abuela responde #Shorts",
+        "description": "Romeu cree que su padre salió adelante solo con su brazo. Su hija Clara recuerda el terreno que vino de un favor y el tío que murió sin jubilación. La abuela conoce los dos lados.\n\nPersonajes ficticios. Guion, narración e imágenes hechos con ayuda de inteligencia artificial, bajo la dirección editorial de Espelho Invertido.\n\nEn tu familia, ¿qué pesó más: el esfuerzo, la suerte o la ayuda de alguien?"
+      }
+    },
+    "thumbnail": {
+      "titulo": "A retífica do avô"
+    }
+  },
+  "elenco": {
+    "romeu": {
+      "descricao": "homem de uns 55 anos, voz grossa e encorpada, fala firme",
+      "frase": "Nesta oficina ninguém ganhou nada de graça, nem o prego da parede."
+    },
+    "clara": {
+      "descricao": "mulher de 22 anos, voz leve e viva, fala rápida mas clara",
+      "frase": "Pai, eu também admiro o vô, só quero contar a história inteira."
+    }
+  },
+  "versao": "curta"
+}

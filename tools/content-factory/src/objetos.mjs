@@ -9,6 +9,10 @@ const linha = (c, ...pts) => { c.moveTo(pts[0], pts[1]); for (let i = 2; i < pts
 const circulo = (c, x, y, r) => { c.moveTo(x + r, y); c.arc(x, y, r, 0, Math.PI * 2); };
 
 export const OBJETOS = {
+  arquivo(c) {
+    c.roundRect(-66, -94, 132, 188, 6);
+    for (const y of [-84, -26, 32]) { c.rect(-54, y, 108, 50); c.rect(-20, y + 10, 40, 14); linha(c, -14, y + 36, 14, y + 36); }
+  },
   celular(c) {
     c.roundRect(-50, -95, 100, 190, 16); c.roundRect(-40, -74, 80, 138, 4);
     linha(c, -12, -85, 12, -85); circulo(c, 0, 79, 7);

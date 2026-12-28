@@ -1,0 +1,232 @@
+{
+  "titulo": "A Corrida Sem Passageiro",
+  "formato": "short",
+  "chronicle_id": "c8a6c63c-3640-4b70-a0e3-e75ffa165234",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "narrador",
+      "texto": "Mil cento e oitenta na semana. Como chamar isso: salário ou renda?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "ambos",
+        "titulo": "Salário ou renda?",
+        "objeto": "pneu",
+        "gente": {
+          "esq": {
+            "pele": "#b27a50",
+            "cabelo": "#cfc8bd",
+            "corte": "calvo",
+            "roupa": "#5c7a52",
+            "idade": 58,
+            "barba": "bigode"
+          },
+          "dir": {
+            "pele": "#7a4a2e",
+            "cabelo": "#1d1512",
+            "corte": "cacheado",
+            "roupa": "#c9503f",
+            "idade": 28,
+            "mulher": true,
+            "brinco": true
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "voz": "josinaldo",
+      "texto": "Tive loja onze anos e fechei. Filho, desconta o pneu, a revisão e o dia que você não rodou.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Josinaldo, motorista",
+        "objeto": "pneu",
+        "gente": {
+          "esq": {
+            "pele": "#b27a50",
+            "cabelo": "#cfc8bd",
+            "corte": "calvo",
+            "roupa": "#5c7a52",
+            "idade": 58,
+            "barba": "bigode"
+          },
+          "dir": {
+            "pele": "#7a4a2e",
+            "cabelo": "#1d1512",
+            "corte": "cacheado",
+            "roupa": "#c9503f",
+            "idade": 28,
+            "mulher": true,
+            "brinco": true
+          }
+        }
+      },
+      "emocao": "preocupado e afetuoso"
+    },
+    {
+      "id": 3,
+      "voz": "renata",
+      "texto": "Fiquei catorze meses sem uma entrevista. O aplicativo me chamou em três dias e não perguntou de quem eu era filha.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Renata, moderadora",
+        "objeto": "pneu",
+        "gente": {
+          "esq": {
+            "pele": "#b27a50",
+            "cabelo": "#cfc8bd",
+            "corte": "calvo",
+            "roupa": "#5c7a52",
+            "idade": 58,
+            "barba": "bigode"
+          },
+          "dir": {
+            "pele": "#7a4a2e",
+            "cabelo": "#1d1512",
+            "corte": "cacheado",
+            "roupa": "#c9503f",
+            "idade": 28,
+            "mulher": true,
+            "brinco": true
+          }
+        }
+      },
+      "emocao": "orgulhosa, sem dureza"
+    },
+    {
+      "id": 4,
+      "voz": "rafael",
+      "texto": "Pagar por peça é bem mais antigo que o celular. A diferença é que a oficina tinha porta, e dava para bater nela.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "rafael",
+        "objeto": "pneu",
+        "gente": {
+          "esq": {
+            "pele": "#b27a50",
+            "cabelo": "#cfc8bd",
+            "corte": "calvo",
+            "roupa": "#5c7a52",
+            "idade": 58,
+            "barba": "bigode"
+          },
+          "dir": {
+            "pele": "#7a4a2e",
+            "cabelo": "#1d1512",
+            "corte": "cacheado",
+            "roupa": "#c9503f",
+            "idade": 28,
+            "mulher": true,
+            "brinco": true
+          }
+        }
+      }
+    },
+    {
+      "id": 5,
+      "voz": "luisa",
+      "texto": "Teste prático: anote quanto entrou na semana e tire o que você gastou para ganhar. Qual dos dois números você conta para os outros?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "luisa",
+        "objeto": "pneu",
+        "gente": {
+          "esq": {
+            "pele": "#b27a50",
+            "cabelo": "#cfc8bd",
+            "corte": "calvo",
+            "roupa": "#5c7a52",
+            "idade": 58,
+            "barba": "bigode"
+          },
+          "dir": {
+            "pele": "#7a4a2e",
+            "cabelo": "#1d1512",
+            "corte": "cacheado",
+            "roupa": "#c9503f",
+            "idade": 28,
+            "mulher": true,
+            "brinco": true
+          }
+        }
+      }
+    },
+    {
+      "id": 6,
+      "voz": "narrador",
+      "texto": "O pai vê o risco. Renata vê a porta que abriu. Se o seu filho mostrasse essa tela, o que você perguntaria primeiro?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "O que você perguntaria?",
+        "objeto": "pneu",
+        "gente": {
+          "esq": {
+            "pele": "#b27a50",
+            "cabelo": "#cfc8bd",
+            "corte": "calvo",
+            "roupa": "#5c7a52",
+            "idade": 58,
+            "barba": "bigode"
+          },
+          "dir": {
+            "pele": "#7a4a2e",
+            "cabelo": "#1d1512",
+            "corte": "cacheado",
+            "roupa": "#c9503f",
+            "idade": 28,
+            "mulher": true,
+            "brinco": true
+          }
+        },
+        "plano": "objeto"
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "Mil cento e oitenta na semana. É salário? #Shorts",
+    "descricao": "O filho mostra o ganho da semana no aplicativo. Josinaldo, que já teve loja, desconta o que ninguém conta. Renata lembra dos catorze meses sem uma entrevista.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/c8a6c63c-3640-4b70-a0e3-e75ffa165234?utm_source=youtube&utm_medium=short&utm_campaign=w53-a-corrida-sem-passageiro\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nSe o seu filho mostrasse essa tela, o que você perguntaria primeiro?",
+    "tags": [
+      "shorts",
+      "trabalho",
+      "aplicativo",
+      "motorista",
+      "renda",
+      "pai e filho",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "localizations": {
+      "en": {
+        "title": "Good week on the app. Is it a salary? #Shorts",
+        "description": "The son shows what he made this week on the app. Josinaldo, who once owned a shop, subtracts what nobody counts. Renata remembers fourteen months without an interview.\n\nFictional characters. Script, narration and images made with the help of AI, under the editorial direction of Espelho Invertido.\n\nIf your son showed you that screen, what would you ask first?"
+      },
+      "es": {
+        "title": "Buena semana en la app. ¿Es un sueldo? #Shorts",
+        "description": "El hijo muestra lo que ganó esta semana en la app. Josinaldo, que tuvo una tienda, descuenta lo que nadie cuenta. Renata recuerda catorce meses sin una entrevista.\n\nPersonajes ficticios. Guion, narración e imágenes hechos con ayuda de inteligencia artificial, bajo la dirección editorial de Espelho Invertido.\n\nSi tu hijo te mostrara esa pantalla, ¿qué le preguntarías primero?"
+      }
+    },
+    "thumbnail": {
+      "titulo": "Salário ou renda?"
+    }
+  },
+  "elenco": {
+    "josinaldo": {
+      "descricao": "homem de uns 58 anos, voz rouca e cansada, fala devagar, carinhoso",
+      "frase": "Senta aqui, meu filho, que conta boa se faz com calma e com lápis."
+    },
+    "renata": {
+      "descricao": "mulher de uns 28 anos, voz jovem e direta, ritmo vivo",
+      "frase": "Eu acordo às cinco, pego dois ônibus e não devo favor a ninguém."
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "titulo": "A Medição da Terra",
+  "formato": "short",
+  "chronicle_id": "24485262-6b39-48e5-9fc4-70fdaa60f638",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "otavio",
+      "texto": "Planto há quarenta anos. Meu pai seguiu um especialista e perdeu tudo. Quem paga o erro do laudo sou eu.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Otávio, agrônomo",
+        "objeto": "balde",
+        "gente": {
+          "esq": {
+            "pele": "#a86a42",
+            "cabelo": "#d5cfc4",
+            "corte": "curto",
+            "roupa": "#7b5a36",
+            "idade": 62,
+            "chapeu": "palha"
+          },
+          "dir": {
+            "pele": "#8f5a38",
+            "cabelo": "#20150f",
+            "corte": "coque",
+            "roupa": "#f4f1ea",
+            "idade": 32,
+            "mulher": true,
+            "oculos": true
+          }
+        }
+      },
+      "emocao": "amargo e firme"
+    },
+    {
+      "id": 2,
+      "voz": "marina",
+      "texto": "Tio, três laboratórios deram o mesmo resultado. O adubo que a planta não absorve desce para o lençol.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Marina, pesquisadora",
+        "objeto": "balde",
+        "gente": {
+          "esq": {
+            "pele": "#a86a42",
+            "cabelo": "#d5cfc4",
+            "corte": "curto",
+            "roupa": "#7b5a36",
+            "idade": 62,
+            "chapeu": "palha"
+          },
+          "dir": {
+            "pele": "#8f5a38",
+            "cabelo": "#20150f",
+            "corte": "coque",
+            "roupa": "#f4f1ea",
+            "idade": 32,
+            "mulher": true,
+            "oculos": true
+          }
+        }
+      },
+      "emocao": "respeitosa, preocupada"
+    },
+    {
+      "id": 3,
+      "voz": "luisa",
+      "texto": "Escolha uma certeza sua. Que resultado faria você mudar de ideia?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "luisa",
+        "objeto": "balde",
+        "gente": {
+          "esq": {
+            "pele": "#a86a42",
+            "cabelo": "#d5cfc4",
+            "corte": "curto",
+            "roupa": "#7b5a36",
+            "idade": 62,
+            "chapeu": "palha"
+          },
+          "dir": {
+            "pele": "#8f5a38",
+            "cabelo": "#20150f",
+            "corte": "coque",
+            "roupa": "#f4f1ea",
+            "idade": 32,
+            "mulher": true,
+            "oculos": true
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "voz": "narrador",
+      "texto": "A avó chama os dois para colher a água no mesmo balde. Com quem da sua família você mediria de novo?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "Medir de novo, juntos?",
+        "objeto": "balde",
+        "gente": {
+          "esq": {
+            "pele": "#a86a42",
+            "cabelo": "#d5cfc4",
+            "corte": "curto",
+            "roupa": "#7b5a36",
+            "idade": 62,
+            "chapeu": "palha"
+          },
+          "dir": {
+            "pele": "#8f5a38",
+            "cabelo": "#20150f",
+            "corte": "coque",
+            "roupa": "#f4f1ea",
+            "idade": 32,
+            "mulher": true,
+            "oculos": true
+          }
+        },
+        "plano": "objeto"
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "Safra recorde, água reprovada #Shorts",
+    "descricao": "Otávio confia na colheita que nunca foi tão grande. Marina, a sobrinha, traz o laudo da água. A avó propõe outra medição, com os dois segurando o mesmo balde.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/24485262-6b39-48e5-9fc4-70fdaa60f638?utm_source=youtube&utm_medium=short&utm_campaign=w53-a-medicao-da-terra\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nCom quem da sua família você toparia medir de novo?",
+    "tags": [
+      "shorts",
+      "ciência",
+      "agricultura",
+      "água",
+      "família",
+      "confiança",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "localizations": {
+      "en": {
+        "title": "Record harvest, bad water report #Shorts",
+        "description": "Otávio trusts the biggest harvest he ever had. Marina, his niece, brings the water report. The grandmother suggests measuring again, with both of them holding the same bucket.\n\nFictional characters. Script, narration and images made with the help of AI, under the editorial direction of Espelho Invertido.\n\nWho in your family would you measure it again with?"
+      },
+      "es": {
+        "title": "Cosecha récord, agua condenada #Shorts",
+        "description": "Otávio confía en la mayor cosecha de su vida. Marina, la sobrina, trae el informe del agua. La abuela propone medir otra vez, los dos con el mismo balde.\n\nPersonajes ficticios. Guion, narración e imágenes hechos con ayuda de inteligencia artificial, bajo la dirección editorial de Espelho Invertido.\n\n¿Con quién de tu familia volverías a medir?"
+      }
+    },
+    "thumbnail": {
+      "titulo": "A safra e o laudo"
+    }
+  },
+  "elenco": {
+    "otavio": {
+      "descricao": "homem de uns 62 anos, do campo, voz grave e áspera, desconfiado",
+      "frase": "Terra eu conheço pelo cheiro, desde menino, antes de chover."
+    },
+    "marina": {
+      "descricao": "mulher de uns 32 anos, voz calma e paciente",
+      "frase": "Eu cresci correndo nesse pasto, tio, e quero que ele continue bom."
+    }
+  },
+  "versao": "curta"
+}
