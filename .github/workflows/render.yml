@@ -17,7 +17,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: render-${{ github.ref }}
+  group: render-${{ github.ref }}-${{ inputs.roteiro }}
   cancel-in-progress: false
 jobs:
   render:
