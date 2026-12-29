@@ -1,0 +1,165 @@
+{
+  "titulo": "A Sombra Do Aparelho",
+  "formato": "short",
+  "chronicle_id": "bde6ff76-b8c3-4849-ab22-bcc309b33786",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "cicero",
+      "texto": "Antes, o bico extra dependia de o capataz gostar da sua cara. O aplicativo não tem preconceito. Só lê dados.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Cícero, mecânico",
+        "objeto": "bigorna",
+        "gente": {
+          "esq": {
+            "pele": "#8b5533",
+            "cabelo": "#1c1410",
+            "corte": "cacheado",
+            "roupa": "#d9803a",
+            "idade": 30
+          },
+          "dir": {
+            "pele": "#c78f66",
+            "cabelo": "#bdb6ab",
+            "corte": "curto",
+            "roupa": "#4b4640",
+            "idade": 60,
+            "barba": "cheia"
+          }
+        }
+      },
+      "emocao": "aliviado, convencido"
+    },
+    {
+      "id": 2,
+      "voz": "rogerio",
+      "texto": "Patrão sem rosto é o pior. Não tem a quem reclamar, nem com quem negociar quando o gás sobe.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Rogério, ferreiro",
+        "objeto": "bigorna",
+        "gente": {
+          "esq": {
+            "pele": "#8b5533",
+            "cabelo": "#1c1410",
+            "corte": "cacheado",
+            "roupa": "#d9803a",
+            "idade": 30
+          },
+          "dir": {
+            "pele": "#c78f66",
+            "cabelo": "#bdb6ab",
+            "corte": "curto",
+            "roupa": "#4b4640",
+            "idade": 60,
+            "barba": "cheia"
+          }
+        }
+      },
+      "emocao": "desconfiado, seco"
+    },
+    {
+      "id": 3,
+      "voz": "luisa",
+      "texto": "Quem escolheu esse ritmo? Se ninguém na oficina sabe, quem garante que o número é neutro?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "luisa",
+        "objeto": "bigorna",
+        "gente": {
+          "esq": {
+            "pele": "#8b5533",
+            "cabelo": "#1c1410",
+            "corte": "cacheado",
+            "roupa": "#d9803a",
+            "idade": 30
+          },
+          "dir": {
+            "pele": "#c78f66",
+            "cabelo": "#bdb6ab",
+            "corte": "curto",
+            "roupa": "#4b4640",
+            "idade": 60,
+            "barba": "cheia"
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "voz": "narrador",
+      "texto": "Um vê justiça no número. O outro vê um chefe que ninguém encontra. Para você, quem manda no seu ritmo?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "Neutro ou sem rosto?",
+        "objeto": "bigorna",
+        "gente": {
+          "esq": {
+            "pele": "#8b5533",
+            "cabelo": "#1c1410",
+            "corte": "cacheado",
+            "roupa": "#d9803a",
+            "idade": 30
+          },
+          "dir": {
+            "pele": "#c78f66",
+            "cabelo": "#bdb6ab",
+            "corte": "curto",
+            "roupa": "#4b4640",
+            "idade": 60,
+            "barba": "cheia"
+          }
+        },
+        "plano": "objeto"
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "Vinte minutos por eixo, ou a nota cai #Shorts",
+    "descricao": "Cícero acha o aplicativo mais justo que o capataz: não tem preconceito, só lê dados. Rogério, o mestre ferreiro, vê um patrão que ninguém consegue encontrar.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/bde6ff76-b8c3-4849-ab22-bcc309b33786?utm_source=youtube&utm_medium=short&utm_campaign=w52-a-sombra-do-aparelho\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nVocê prefere ser medido por um chefe que conhece ou por um número que ninguém explica?",
+    "tags": [
+      "shorts",
+      "trabalho",
+      "aplicativo",
+      "algoritmo",
+      "oficina",
+      "metas",
+      "gerações",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "localizations": {
+      "en": {
+        "title": "Twenty minutes per axle, or the score drops #Shorts",
+        "description": "Cícero thinks the app is fairer than the foreman: no prejudice, only data. Rogério, the master smith, sees a boss nobody can find.\n\nFictional characters. Script, narration and images made with the help of AI, under the editorial direction of Espelho Invertido.\n\nWould you rather be measured by a boss you know or by a number nobody explains?"
+      },
+      "es": {
+        "title": "Veinte minutos por eje, o baja la nota #Shorts",
+        "description": "Cícero cree que la aplicación es más justa que el capataz: sin prejuicios, solo datos. Rogério, el maestro herrero, ve un jefe que nadie encuentra.\n\nPersonajes ficticios. Guion, narración e imágenes hechos con ayuda de inteligencia artificial, bajo la dirección editorial de Espelho Invertido.\n\n¿Prefieres que te mida un jefe que conoces o un número que nadie explica?"
+      }
+    },
+    "thumbnail": {
+      "titulo": "Vinte minutos por eixo"
+    }
+  },
+  "elenco": {
+    "cicero": {
+      "descricao": "homem de uns 30 anos, voz média, animada e prática",
+      "frase": "Eu gosto de saber a regra do jogo antes de pegar na ferramenta."
+    },
+    "rogerio": {
+      "descricao": "homem de uns 60 anos, voz rouca e grave, seco, frases curtas",
+      "frase": "Ferro a gente dobra no fogo e no braço. Gente é outra história."
+    }
+  },
+  "versao": "curta"
+}
