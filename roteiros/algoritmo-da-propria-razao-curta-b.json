@@ -1,0 +1,214 @@
+{
+  "titulo": "O Algoritmo da Própria Razão",
+  "formato": "short",
+  "chronicle_id": "2c8a1d0e-07b6-45ae-9926-1676839ce520",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "bernardo",
+      "texto": "Olha essa cooperativa de sapateiros: dividiu as sobras por hora trabalhada. Está aí a prova de que dá certo.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Bernardo, o caçula",
+        "objeto": "xicara",
+        "gente": {
+          "esq": {
+            "pele": "#c58d63",
+            "cabelo": "#5b5049",
+            "corte": "calvo",
+            "roupa": "#4f6a4a",
+            "idade": 50,
+            "oculos": true
+          },
+          "dir": {
+            "pele": "#c58d63",
+            "cabelo": "#2c1d15",
+            "corte": "curto",
+            "roupa": "#c44f3c",
+            "idade": 38,
+            "barba": "cheia"
+          }
+        }
+      },
+      "emocao": "entusiasmado"
+    },
+    {
+      "id": 2,
+      "voz": "moacir",
+      "texto": "E o seu Antenor, que vendeu o carro para pagar a rescisão? Está aí a prova de que não dá.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Moacir, o relojoeiro",
+        "objeto": "xicara",
+        "gente": {
+          "esq": {
+            "pele": "#c58d63",
+            "cabelo": "#5b5049",
+            "corte": "calvo",
+            "roupa": "#4f6a4a",
+            "idade": 50,
+            "oculos": true
+          },
+          "dir": {
+            "pele": "#c58d63",
+            "cabelo": "#2c1d15",
+            "corte": "curto",
+            "roupa": "#c44f3c",
+            "idade": 38,
+            "barba": "cheia"
+          }
+        }
+      },
+      "emocao": "cético, com um fundo de tristeza"
+    },
+    {
+      "id": 3,
+      "voz": "clarice",
+      "texto": "A dor de vocês é a mesma. A conclusão já estava pronta antes do aparelho.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "ambos",
+        "rotulo": "Dona Clarice, a mãe",
+        "objeto": "xicara",
+        "gente": {
+          "esq": {
+            "pele": "#c58d63",
+            "cabelo": "#5b5049",
+            "corte": "calvo",
+            "roupa": "#4f6a4a",
+            "idade": 50,
+            "oculos": true
+          },
+          "dir": {
+            "pele": "#c58d63",
+            "cabelo": "#2c1d15",
+            "corte": "curto",
+            "roupa": "#c44f3c",
+            "idade": 38,
+            "barba": "cheia"
+          },
+          "fala": {
+            "pele": "#cf9a72",
+            "cabelo": "#efe9df",
+            "corte": "coque",
+            "roupa": "#8a6a9c",
+            "idade": 72,
+            "mulher": true,
+            "brinco": true
+          }
+        },
+        "plano": "rosto"
+      },
+      "emocao": "serena e cansada da briga"
+    },
+    {
+      "id": 4,
+      "voz": "luisa",
+      "texto": "O aplicativo não esconde o outro lado. Só mostra mais do que te prende.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "luisa",
+        "objeto": "xicara",
+        "gente": {
+          "esq": {
+            "pele": "#c58d63",
+            "cabelo": "#5b5049",
+            "corte": "calvo",
+            "roupa": "#4f6a4a",
+            "idade": 50,
+            "oculos": true
+          },
+          "dir": {
+            "pele": "#c58d63",
+            "cabelo": "#2c1d15",
+            "corte": "curto",
+            "roupa": "#c44f3c",
+            "idade": 38,
+            "barba": "cheia"
+          }
+        }
+      }
+    },
+    {
+      "id": 5,
+      "voz": "narrador",
+      "texto": "O que o seu grupo nunca posta sobre o próprio lado?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "O que o seu grupo não posta?",
+        "objeto": "xicara",
+        "gente": {
+          "esq": {
+            "pele": "#c58d63",
+            "cabelo": "#5b5049",
+            "corte": "calvo",
+            "roupa": "#4f6a4a",
+            "idade": 50,
+            "oculos": true
+          },
+          "dir": {
+            "pele": "#c58d63",
+            "cabelo": "#2c1d15",
+            "corte": "curto",
+            "roupa": "#c44f3c",
+            "idade": 38,
+            "barba": "cheia"
+          }
+        },
+        "plano": "objeto"
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "Dois irmãos, o mesmo app, dois Brasis #Shorts",
+    "descricao": "Bernardo vê uma cooperativa que deu certo. Moacir vê uma oficina que quebrou. Os dois têm prova, e a mãe lembra que a conclusão já estava pronta antes do celular.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/2c8a1d0e-07b6-45ae-9926-1676839ce520?utm_source=youtube&utm_medium=short&utm_campaign=w52-algoritmo-da-propria-razao\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nO que o seu grupo nunca posta sobre o próprio lado?",
+    "tags": [
+      "shorts",
+      "algoritmo",
+      "bolha",
+      "viés de confirmação",
+      "irmãos",
+      "trabalho",
+      "cooperativa",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "localizations": {
+      "en": {
+        "title": "Two brothers, one app, two Brazils #Shorts",
+        "description": "Bernardo sees a cooperative that worked. Moacir sees a workshop that went broke. Both have proof, and their mother reminds them the conclusion was ready before the phone.\n\nFictional characters. Script, narration and images made with the help of AI, under the editorial direction of Espelho Invertido.\n\nWhat does your group never post about its own side?"
+      },
+      "es": {
+        "title": "Dos hermanos, la misma app, dos Brasiles #Shorts",
+        "description": "Bernardo ve una cooperativa que funcionó. Moacir ve un taller que quebró. Los dos tienen pruebas, y la madre les recuerda que la conclusión ya estaba lista antes del celular.\n\nPersonajes ficticios. Guion, narración e imágenes hechos con ayuda de inteligencia artificial, bajo la dirección editorial de Espelho Invertido.\n\n¿Qué es lo que tu grupo nunca publica sobre su propio lado?"
+      }
+    },
+    "thumbnail": {
+      "titulo": "Mesmo app, dois Brasis"
+    }
+  },
+  "elenco": {
+    "bernardo": {
+      "descricao": "homem de uns 38 anos, voz clara, entusiasmado",
+      "frase": "Quando o pessoal se junta de verdade, a coisa anda, eu já vi."
+    },
+    "moacir": {
+      "descricao": "homem de uns 48 anos, voz mais grave e lenta, cético",
+      "frase": "Relógio bom não se julga pelo brilho, se julga pela hora que marca."
+    },
+    "clarice": {
+      "descricao": "mulher de uns 72 anos, voz doce e um pouco trêmula, serena",
+      "frase": "Café esfria, menino, e briga de irmão também devia esfriar logo."
+    }
+  },
+  "versao": "curta"
+}
