@@ -119,6 +119,11 @@ export const OBJETOS = {
     c.ellipse(0, 6, 96, 50, -0.18, 0, Math.PI * 2);
     for (const x of [-46, -4, 38]) { c.moveTo(x - 16, 30 - x * 0.18); c.quadraticCurveTo(x - 6, -10 - x * 0.18, x + 20, -26 - x * 0.18); }
   },
+  televisao(c) {
+    c.roundRect(-94, -50, 188, 124, 12); c.roundRect(-80, -36, 124, 96, 8);
+    circulo(c, 68, -16, 10); circulo(c, 68, 16, 10); linha(c, -50, 74, -62, 94); linha(c, 50, 74, 62, 94);
+    linha(c, -6, -50, -46, -96); linha(c, 6, -50, 46, -96);
+  },
   moeda(c) {
     circulo(c, 0, 0, 94); circulo(c, 0, 0, 78);
     linha(c, -44, -26, -26, -42, -26, 42); linha(c, -44, 42, -8, 42);

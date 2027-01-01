@@ -1,0 +1,167 @@
+{
+  "titulo": "A Protagonista",
+  "formato": "short",
+  "chronicle_id": "0ad33f02-8e61-4697-903a-67d15fc4bd47",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "narrador",
+      "texto": "Nove da noite, em Olinda. Só a avó olha a novela.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "ambos",
+        "titulo": "Três telas, um sofá",
+        "objeto": "televisao",
+        "gente": {
+          "esq": {
+            "pele": "#7d4d30",
+            "cabelo": "#dcd8d1",
+            "corte": "coque",
+            "roupa": "#6a4c8c",
+            "idade": 74,
+            "brinco": true,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#a0693f",
+            "cabelo": "#1d1512",
+            "corte": "longo",
+            "roupa": "#4f8a8b",
+            "idade": 19,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "voz": "narrador",
+      "texto": "A neta, Iara, lê: o Google pediu patente de um canal feito por máquina. Um para cada pessoa, com a sua cara de protagonista.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Iara, a neta",
+        "objeto": "televisao",
+        "gente": {
+          "esq": {
+            "pele": "#8f5b39",
+            "cabelo": "#231813",
+            "corte": "curto",
+            "barba": "cheia",
+            "roupa": "#a8452f",
+            "idade": 46
+          },
+          "dir": {
+            "pele": "#a0693f",
+            "cabelo": "#1d1512",
+            "corte": "longo",
+            "roupa": "#4f8a8b",
+            "idade": 19,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "voz": "narrador",
+      "texto": "Dona Zuleide abaixa o volume: eu queria. Na novela, eu sempre apareci abrindo a porta, levando a bandeja.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Dona Zuleide, 74",
+        "objeto": "televisao",
+        "gente": {
+          "esq": {
+            "pele": "#8f5b39",
+            "cabelo": "#231813",
+            "corte": "curto",
+            "barba": "cheia",
+            "roupa": "#a8452f",
+            "idade": 46
+          },
+          "dir": {
+            "pele": "#a0693f",
+            "cabelo": "#1d1512",
+            "corte": "longo",
+            "roupa": "#4f8a8b",
+            "idade": 19,
+            "mulher": true
+          },
+          "fala": {
+            "pele": "#7d4d30",
+            "cabelo": "#dcd8d1",
+            "corte": "coque",
+            "roupa": "#6a4c8c",
+            "idade": 74,
+            "brinco": true,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "voz": "narrador",
+      "texto": "A história dela estava numa caixa de sapato. O que você perderia se trocasse a sala de todos por um filme só seu?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "Sala de todos ou filme só seu?",
+        "objeto": "televisao",
+        "gente": {
+          "esq": {
+            "pele": "#7d4d30",
+            "cabelo": "#dcd8d1",
+            "corte": "coque",
+            "roupa": "#6a4c8c",
+            "idade": 74,
+            "brinco": true,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#a0693f",
+            "cabelo": "#1d1512",
+            "corte": "longo",
+            "roupa": "#4f8a8b",
+            "idade": 19,
+            "mulher": true
+          }
+        }
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "A avó queria ser a protagonista #Shorts",
+    "descricao": "Renan sente falta da sala em que todos viam a mesma novela. Dona Zuleide lembra que, nela, sempre apareceu de uniforme. Iara vê o anúncio escondido no canal feito só para você.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/0ad33f02-8e61-4697-903a-67d15fc4bd47?utm_source=youtube&utm_medium=short&utm_campaign=w01-a-protagonista\n\nFonte: pedido de patente US 2026/0370899 A1, Google LLC, publicado em 19/11/2026 (pendente, não é produto).\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nVocê trocaria a sala de todos por um filme só seu?",
+    "tags": [
+      "shorts",
+      "novela",
+      "televisão",
+      "inteligência artificial",
+      "patente",
+      "avó",
+      "família",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "localizations": {
+      "en": {
+        "title": "Grandma wanted to be the lead #Shorts",
+        "description": "Renan misses the room where everyone watched the same soap opera. Zuleide remembers that, in it, she always appeared in a maid's uniform. Iara sees the ad hidden in a channel made just for you.\n\nSource: patent application US 2026/0370899 A1, Google LLC, published 11/19/2026 (pending, not a product).\n\nFictional characters. Script, narration and images made with the help of AI, under the editorial direction of Espelho Invertido.\n\nWould you trade the shared room for a film that is only yours?"
+      },
+      "es": {
+        "title": "La abuela quería ser la protagonista #Shorts",
+        "description": "Renan extraña la sala donde todos veían la misma telenovela. Doña Zuleide recuerda que, en ella, siempre aparecía de uniforme. Iara ve el anuncio escondido en un canal hecho solo para ti.\n\nFuente: solicitud de patente US 2026/0370899 A1, Google LLC, publicada el 19/11/2026 (pendiente, no es un producto).\n\nPersonajes ficticios. Guion, narración e imágenes hechos con ayuda de inteligencia artificial, bajo la dirección editorial de Espelho Invertido.\n\n¿Cambiarías la sala de todos por una película solo tuya?"
+      }
+    },
+    "thumbnail": {
+      "titulo": "A avó queria ser a protagonista"
+    }
+  }
+}
