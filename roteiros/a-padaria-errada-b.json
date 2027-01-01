@@ -1,0 +1,245 @@
+{
+  "titulo": "A Padaria Errada",
+  "formato": "short",
+  "chronicle_id": "5638c1e4-e9f0-459c-a03f-04f8aa96a879",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "narrador",
+      "texto": "Na terça, sobraram cento e noventa pães. Nunca tinha passado de trinta.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "ambos",
+        "titulo": "190 pães na sobra",
+        "objeto": "pao",
+        "gente": {
+          "esq": {
+            "pele": "#8d5a3a",
+            "cabelo": "#d8d4cd",
+            "corte": "calvo",
+            "barba": "bigode",
+            "roupa": "#5b6e8a",
+            "idade": 67
+          },
+          "dir": {
+            "pele": "#e0ac84",
+            "cabelo": "#7a3b22",
+            "corte": "coque",
+            "roupa": "#f2ead8",
+            "idade": 52,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "voz": "narrador",
+      "texto": "No grupo da rua, um print: a máquina dizia que a padaria da Dalva fora interditada. Era outra, de mesmo nome, em outro estado.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Dalva, a padeira",
+        "objeto": "pao",
+        "gente": {
+          "esq": {
+            "pele": "#8d5a3a",
+            "cabelo": "#d8d4cd",
+            "corte": "calvo",
+            "barba": "bigode",
+            "roupa": "#5b6e8a",
+            "idade": 67
+          },
+          "dir": {
+            "pele": "#e0ac84",
+            "cabelo": "#7a3b22",
+            "corte": "coque",
+            "roupa": "#f2ead8",
+            "idade": 52,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "voz": "narrador",
+      "texto": "Quem mandou foi seu Edmilson, vigilante aposentado, freguês de seis pães. Para duzentas e doze pessoas.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Edmilson, 67",
+        "objeto": "pao",
+        "gente": {
+          "esq": {
+            "pele": "#8d5a3a",
+            "cabelo": "#d8d4cd",
+            "corte": "calvo",
+            "barba": "bigode",
+            "roupa": "#5b6e8a",
+            "idade": 67
+          },
+          "dir": {
+            "pele": "#e0ac84",
+            "cabelo": "#7a3b22",
+            "corte": "coque",
+            "roupa": "#f2ead8",
+            "idade": 52,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "voz": "narrador",
+      "texto": "Por que não atravessou a rua? Em 2019, uma diretora calou sobre um freezer, e a neta dele ficou quatro dias no soro.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "objeto": "pao",
+        "gente": {
+          "esq": {
+            "pele": "#8d5a3a",
+            "cabelo": "#d8d4cd",
+            "corte": "calvo",
+            "barba": "bigode",
+            "roupa": "#5b6e8a",
+            "idade": 67
+          },
+          "dir": {
+            "pele": "#e0ac84",
+            "cabelo": "#7a3b22",
+            "corte": "coque",
+            "roupa": "#f2ead8",
+            "idade": 52,
+            "mulher": true
+          }
+        },
+        "plano": "porta",
+        "titulo": "Por que não atravessou a rua?"
+      }
+    },
+    {
+      "id": 5,
+      "voz": "rafael",
+      "texto": "Ninguém acreditou na máquina. Acreditaram no Edmilson. E muita gente espalha porque um dia foi vítima de um silêncio.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "rafael",
+        "objeto": "pao",
+        "gente": {
+          "esq": {
+            "pele": "#8d5a3a",
+            "cabelo": "#d8d4cd",
+            "corte": "calvo",
+            "barba": "bigode",
+            "roupa": "#5b6e8a",
+            "idade": 67
+          },
+          "dir": {
+            "pele": "#e0ac84",
+            "cabelo": "#7a3b22",
+            "corte": "coque",
+            "roupa": "#f2ead8",
+            "idade": 52,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 6,
+      "voz": "luisa",
+      "texto": "Antes de encaminhar: de que cidade é, de que dia é, e o que diz quem foi citado? A padaria ficava a quatro casas.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "luisa",
+        "objeto": "pao",
+        "gente": {
+          "esq": {
+            "pele": "#8d5a3a",
+            "cabelo": "#d8d4cd",
+            "corte": "calvo",
+            "barba": "bigode",
+            "roupa": "#5b6e8a",
+            "idade": 67
+          },
+          "dir": {
+            "pele": "#e0ac84",
+            "cabelo": "#7a3b22",
+            "corte": "coque",
+            "roupa": "#f2ead8",
+            "idade": 52,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 7,
+      "voz": "narrador",
+      "texto": "A acusação correu em dez minutos. O desmentido, só com ele na calçada. Quando a tela responde na hora, a pessoa está a que distância?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "A que distância está a pessoa?",
+        "objeto": "pao",
+        "gente": {
+          "esq": {
+            "pele": "#8d5a3a",
+            "cabelo": "#d8d4cd",
+            "corte": "calvo",
+            "barba": "bigode",
+            "roupa": "#5b6e8a",
+            "idade": 67
+          },
+          "dir": {
+            "pele": "#e0ac84",
+            "cabelo": "#7a3b22",
+            "corte": "coque",
+            "roupa": "#f2ead8",
+            "idade": 52,
+            "mulher": true
+          }
+        }
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "A IA errou a padaria e o pão sobrou #Shorts",
+    "descricao": "Uma resposta de inteligência artificial confundiu duas padarias com o mesmo nome. Seu Edmilson mandou para o grupo da rua, e a Dalva jogou pão fora por dois dias. Ele tinha um motivo para não calar.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/5638c1e4-e9f0-459c-a03f-04f8aa96a879?utm_source=youtube&utm_medium=short&utm_campaign=w02-a-padaria-errada\n\nFonte: estudo da União Europeia de Radiodifusão (EBU) com a BBC, 22/10/2025, sobre notícias em assistentes de IA: 45% das respostas tinham pelo menos um problema importante; em 31%, o problema era a fonte. https://www.bbc.co.uk/mediacentre/2025/new-ebu-research-ai-assistants-news-content\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nQuando uma tela responde na hora, a que distância está a pessoa de quem ela fala?",
+    "tags": [
+      "shorts",
+      "fake news",
+      "boato",
+      "inteligência artificial",
+      "padaria",
+      "grupo da rua",
+      "desinformação",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "localizations": {
+      "en": {
+        "title": "AI got the wrong bakery #Shorts",
+        "description": "An AI answer mixed up two bakeries with the same name. Edmilson sent it to the street group, and Dalva threw bread away for two days. He had a reason not to stay silent.\n\nSource: European Broadcasting Union (EBU) and BBC study, 10/22/2025, on news in AI assistants: 45% of answers had at least one significant issue; in 31%, the issue was sourcing.\n\nFictional characters. Script, narration and images made with the help of AI, under the editorial direction of Espelho Invertido.\n\nWhen a screen answers instantly, how far away is the person it talks about?"
+      },
+      "es": {
+        "title": "La IA se equivocó de panadería #Shorts",
+        "description": "Una respuesta de inteligencia artificial confundió dos panaderías con el mismo nombre. Edmilson la mandó al grupo de la calle y Dalva tiró pan durante dos días. Él tenía un motivo para no callar.\n\nFuente: estudio de la Unión Europea de Radiodifusión (UER) con la BBC, 22/10/2025, sobre noticias en asistentes de IA: el 45% de las respuestas tenía al menos un problema importante; en el 31%, el problema era la fuente.\n\nPersonajes ficticios. Guion, narración e imágenes hechos con ayuda de inteligencia artificial, bajo la dirección editorial de Espelho Invertido.\n\nCuando una pantalla responde al instante, ¿a qué distancia está la persona de la que habla?"
+      }
+    },
+    "thumbnail": {
+      "titulo": "A IA errou a padaria"
+    }
+  }
+}

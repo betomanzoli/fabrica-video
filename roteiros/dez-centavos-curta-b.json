@@ -1,0 +1,191 @@
+{
+  "titulo": "Dez Centavos",
+  "formato": "short",
+  "chronicle_id": "be262d55-16e0-4f14-be6a-bbdd118c96a3",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "narrador",
+      "texto": "Doze minutos na frente do amaciante, por dez centavos.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "ambos",
+        "titulo": "Dez centavos",
+        "objeto": "moeda",
+        "gente": {
+          "esq": {
+            "pele": "#a86f49",
+            "cabelo": "#2a1d16",
+            "corte": "curto",
+            "barba": "bigode",
+            "roupa": "#2f4858",
+            "idade": 48
+          },
+          "dir": {
+            "pele": "#b27a52",
+            "cabelo": "#33211a",
+            "corte": "longo",
+            "roupa": "#c56a3d",
+            "idade": 44,
+            "brinco": true,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "voz": "narrador",
+      "texto": "O irmão, Wilson, dono de dois caminhões, perde a paciência: quanto vale a sua hora? Você precisa pensar grande.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Wilson, o irmão",
+        "objeto": "moeda",
+        "gente": {
+          "esq": {
+            "pele": "#a86f49",
+            "cabelo": "#2a1d16",
+            "corte": "curto",
+            "barba": "bigode",
+            "roupa": "#2f4858",
+            "idade": 48
+          },
+          "dir": {
+            "pele": "#b27a52",
+            "cabelo": "#33211a",
+            "corte": "longo",
+            "roupa": "#c56a3d",
+            "idade": 44,
+            "brinco": true,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "voz": "narrador",
+      "texto": "Rosângela sabe: onze e quarenta, no refeitório da fábrica. E lembra que ele saiu de casa para morar sem aluguel.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Rosângela",
+        "objeto": "moeda",
+        "gente": {
+          "esq": {
+            "pele": "#a86f49",
+            "cabelo": "#2a1d16",
+            "corte": "curto",
+            "barba": "bigode",
+            "roupa": "#2f4858",
+            "idade": 48
+          },
+          "dir": {
+            "pele": "#b27a52",
+            "cabelo": "#33211a",
+            "corte": "longo",
+            "roupa": "#c56a3d",
+            "idade": 44,
+            "brinco": true,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "voz": "narrador",
+      "texto": "Aí o telefone do Wilson toca. Parcela atrasada. E a filha esperou por ele, de roupa de balé.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Wilson, o irmão",
+        "objeto": "moeda",
+        "gente": {
+          "esq": {
+            "pele": "#a86f49",
+            "cabelo": "#2a1d16",
+            "corte": "curto",
+            "barba": "bigode",
+            "roupa": "#2f4858",
+            "idade": 48
+          },
+          "dir": {
+            "pele": "#b27a52",
+            "cabelo": "#33211a",
+            "corte": "longo",
+            "roupa": "#c56a3d",
+            "idade": 44,
+            "brinco": true,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 5,
+      "voz": "narrador",
+      "texto": "No fim, ela abre a caderneta azul: quanto é a parcela? Quem você já chamou de desorganizado sem saber da conta?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "Quem faz a conta?",
+        "objeto": "moeda",
+        "gente": {
+          "esq": {
+            "pele": "#a86f49",
+            "cabelo": "#2a1d16",
+            "corte": "curto",
+            "barba": "bigode",
+            "roupa": "#2f4858",
+            "idade": 48
+          },
+          "dir": {
+            "pele": "#b27a52",
+            "cabelo": "#33211a",
+            "corte": "longo",
+            "roupa": "#c56a3d",
+            "idade": 44,
+            "brinco": true,
+            "mulher": true
+          }
+        }
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "Dez centavos e o irmão que pensa grande #Shorts",
+    "descricao": "Wilson acha que a irmã perde tempo com dez centavos. Rosângela sabe quanto vale a hora dela. No fim do dia, os dois esqueceram uma coisa importante, e só um deles sabe fazer a conta.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/be262d55-16e0-4f14-be6a-bbdd118c96a3?utm_source=youtube&utm_medium=short&utm_campaign=w03-dez-centavos\n\nFontes: Mani, Mullainathan, Shafir e Zhao, \"Poverty Impedes Cognitive Function\", Science 341, 976 (2013), https://doi.org/10.1126/science.1238041. Ressalva: O'Donnell e outros, PNAS (2021), refizeram 20 estudos sobre escassez, com confirmações e falhas, https://doi.org/10.1073/pnas.2103313118\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nQuem você já chamou de desorganizado sem saber da conta?",
+    "tags": [
+      "shorts",
+      "pobreza",
+      "dinheiro",
+      "mercado",
+      "irmãos",
+      "meritocracia",
+      "família",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "localizations": {
+      "en": {
+        "title": "Ten cents and the brother who thinks big #Shorts",
+        "description": "Wilson thinks his sister wastes time over ten cents. Rosângela knows what her hour is worth. By the end of the day both forgot something important, and only one of them knows how to do the math.\n\nSources: Mani, Mullainathan, Shafir and Zhao, \"Poverty Impedes Cognitive Function\", Science 341, 976 (2013). Caveat: O'Donnell et al., PNAS (2021), re-ran 20 scarcity studies, with confirmations and failures.\n\nFictional characters. Script, narration and images made with the help of AI, under the editorial direction of Espelho Invertido.\n\nWho have you called disorganized without knowing their math?"
+      },
+      "es": {
+        "title": "Diez centavos y el hermano que piensa en grande #Shorts",
+        "description": "Wilson cree que su hermana pierde tiempo por diez centavos. Rosângela sabe cuánto vale su hora. Al final del día, los dos olvidaron algo importante, y solo uno sabe hacer la cuenta.\n\nFuentes: Mani, Mullainathan, Shafir y Zhao, \"Poverty Impedes Cognitive Function\", Science 341, 976 (2013). Salvedad: O'Donnell y otros, PNAS (2021), repitieron 20 estudios sobre escasez, con confirmaciones y fallos.\n\nPersonajes ficticios. Guion, narración e imágenes hechos con ayuda de inteligencia artificial, bajo la dirección editorial de Espelho Invertido.\n\n¿A quién llamaste desorganizado sin conocer sus cuentas?"
+      }
+    },
+    "thumbnail": {
+      "titulo": "Dez centavos"
+    }
+  }
+}

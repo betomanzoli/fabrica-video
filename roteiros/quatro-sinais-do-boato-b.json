@@ -1,0 +1,206 @@
+{
+  "titulo": "Ele mandou o boato para 212 pessoas. Por quê?",
+  "formato": "short",
+  "chronicle_id": "5638c1e4-e9f0-459c-a03f-04f8aa96a879",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "narrador",
+      "texto": "Edmilson mandou um boato para duzentas e doze pessoas. Por quê?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "objeto": "celular",
+        "lado": "ambos",
+        "titulo": "212 pessoas",
+        "gente": {
+          "esq": {
+            "pele": "#8d5a3a",
+            "cabelo": "#d8d4cd",
+            "corte": "calvo",
+            "barba": "bigode",
+            "roupa": "#5b6e8a",
+            "idade": 67
+          },
+          "dir": {
+            "pele": "#e0ac84",
+            "cabelo": "#7a3b22",
+            "corte": "coque",
+            "roupa": "#f2ead8",
+            "idade": 52,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "voz": "narrador",
+      "texto": "Quatro: leu a resposta da máquina, e não a notícia.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "objeto": "celular",
+        "lado": "nenhum",
+        "plano": "objeto",
+        "titulo": "4. Não leu a notícia",
+        "gente": {
+          "esq": {
+            "pele": "#8d5a3a",
+            "cabelo": "#d8d4cd",
+            "corte": "calvo",
+            "barba": "bigode",
+            "roupa": "#5b6e8a",
+            "idade": 67
+          },
+          "dir": {
+            "pele": "#e0ac84",
+            "cabelo": "#7a3b22",
+            "corte": "coque",
+            "roupa": "#f2ead8",
+            "idade": 52,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "voz": "narrador",
+      "texto": "Três: não viu que a padaria era de outra cidade.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "objeto": "pao",
+        "lado": "nenhum",
+        "plano": "objeto",
+        "titulo": "3. Era outra padaria",
+        "gente": {
+          "esq": {
+            "pele": "#8d5a3a",
+            "cabelo": "#d8d4cd",
+            "corte": "calvo",
+            "barba": "bigode",
+            "roupa": "#5b6e8a",
+            "idade": 67
+          },
+          "dir": {
+            "pele": "#e0ac84",
+            "cabelo": "#7a3b22",
+            "corte": "coque",
+            "roupa": "#f2ead8",
+            "idade": 52,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "voz": "narrador",
+      "texto": "Dois: a padaria ficava a quatro casas, e ele não perguntou.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "objeto": "pao",
+        "lado": "dir",
+        "rotulo": "2. Dalva, a quatro casas",
+        "gente": {
+          "esq": {
+            "pele": "#8d5a3a",
+            "cabelo": "#d8d4cd",
+            "corte": "calvo",
+            "barba": "bigode",
+            "roupa": "#5b6e8a",
+            "idade": 67
+          },
+          "dir": {
+            "pele": "#e0ac84",
+            "cabelo": "#7a3b22",
+            "corte": "coque",
+            "roupa": "#f2ead8",
+            "idade": 52,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 5,
+      "voz": "narrador",
+      "texto": "Um: anos antes, calaram um perigo na escola da neta dele. Ele prometeu nunca calar.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "objeto": "pao",
+        "lado": "esq",
+        "rotulo": "1. Ele pensou na neta",
+        "gente": {
+          "esq": {
+            "pele": "#8d5a3a",
+            "cabelo": "#d8d4cd",
+            "corte": "calvo",
+            "barba": "bigode",
+            "roupa": "#5b6e8a",
+            "idade": 67
+          },
+          "dir": {
+            "pele": "#e0ac84",
+            "cabelo": "#7a3b22",
+            "corte": "coque",
+            "roupa": "#f2ead8",
+            "idade": 52,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 6,
+      "voz": "narrador",
+      "texto": "Dona Dalva jogou pão fora por dois dias. O que você teria perguntado antes?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "objeto": "pao",
+        "lado": "nenhum",
+        "titulo": "O que perguntar antes?",
+        "gente": {
+          "esq": {
+            "pele": "#8d5a3a",
+            "cabelo": "#d8d4cd",
+            "corte": "calvo",
+            "barba": "bigode",
+            "roupa": "#5b6e8a",
+            "idade": 67
+          },
+          "dir": {
+            "pele": "#e0ac84",
+            "cabelo": "#7a3b22",
+            "corte": "coque",
+            "roupa": "#f2ead8",
+            "idade": 52,
+            "mulher": true
+          }
+        }
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "Ele mandou o boato para 212 pessoas. Por quê? #Shorts",
+    "descricao": "Uma resposta pronta de inteligência artificial acusou a padaria errada. Dona Dalva pagou a conta, e Edmilson tinha um motivo para correr.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/5638c1e4-e9f0-459c-a03f-04f8aa96a879?utm_source=youtube&utm_medium=short&utm_campaign=2027-w02-quatro-sinais\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nQual dos quatro você já fez?",
+    "tags": [
+      "shorts",
+      "boato",
+      "grupo da família",
+      "notícia",
+      "inteligência artificial",
+      "padaria",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "thumbnail": {
+      "titulo": "Ele mandou o boato para 212 pessoas. Por quê?"
+    }
+  }
+}

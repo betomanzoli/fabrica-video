@@ -1,0 +1,222 @@
+{
+  "titulo": "O Presente Grátis que Pede um Código",
+  "formato": "short",
+  "chronicle_id": null,
+  "avulso": true,
+  "pauta": "Decisão editorial da 30 (19) em 12/12/2026 (RETOMAR ~15:05): alerta do golpe do 'grátis com código' em forma de crônica, dois lados com respeito, sem marca de empresa. Origem: nota da 80 sobre o Muse (vault/09-Estudos-de-posts/Post do dono 12-12 — Muse…). As 3 travas da cena 5 são genéricas e verdadeiras para qualquer app (loja oficial, nunca colar código de estranho, conferir permissões).",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "narrador",
+      "texto": "No grupo da família: presente grátis. É só colar o código.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "ambos",
+        "titulo": "Um ano de graça",
+        "objeto": "celular",
+        "gente": {
+          "esq": {
+            "pele": "#c98f66",
+            "cabelo": "#b9b4ae",
+            "corte": "curto-f",
+            "roupa": "#b5566b",
+            "idade": 63,
+            "oculos": true,
+            "brinco": true,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#b87b52",
+            "cabelo": "#1f1713",
+            "corte": "cacheado",
+            "roupa": "#3f7d6a",
+            "idade": 22
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "voz": "narrador",
+      "texto": "Um ano de inteligência artificial. Dona Neide, sessenta e três anos, viu que mandou a comadre. Colou e apertou em permitir.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Dona Neide, 63",
+        "objeto": "celular",
+        "gente": {
+          "esq": {
+            "pele": "#c98f66",
+            "cabelo": "#b9b4ae",
+            "corte": "curto-f",
+            "roupa": "#b5566b",
+            "idade": 63,
+            "oculos": true,
+            "brinco": true,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#b87b52",
+            "cabelo": "#1f1713",
+            "corte": "cacheado",
+            "roupa": "#3f7d6a",
+            "idade": 22
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "voz": "narrador",
+      "texto": "No dia seguinte, a conta dela mandou a mesma mensagem para todo mundo. O neto, Caio, ligou: vó, isso era golpe na cara.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Caio, o neto",
+        "objeto": "celular",
+        "gente": {
+          "esq": {
+            "pele": "#c98f66",
+            "cabelo": "#b9b4ae",
+            "corte": "curto-f",
+            "roupa": "#b5566b",
+            "idade": 63,
+            "oculos": true,
+            "brinco": true,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#b87b52",
+            "cabelo": "#1f1713",
+            "corte": "cacheado",
+            "roupa": "#3f7d6a",
+            "idade": 22
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "voz": "rafael",
+      "texto": "Ela não confiou no código. Confiou na comadre. Esse golpe não pede senha: pede licença, com o rosto de quem a gente gosta.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "rafael",
+        "objeto": "celular",
+        "gente": {
+          "esq": {
+            "pele": "#c98f66",
+            "cabelo": "#b9b4ae",
+            "corte": "curto-f",
+            "roupa": "#b5566b",
+            "idade": 63,
+            "oculos": true,
+            "brinco": true,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#b87b52",
+            "cabelo": "#1f1713",
+            "corte": "cacheado",
+            "roupa": "#3f7d6a",
+            "idade": 22
+          }
+        }
+      }
+    },
+    {
+      "id": 5,
+      "voz": "luisa",
+      "texto": "No concreto: aplicativo, só pela loja oficial. Código de estranho, nunca. E confira hoje quem tem permissão na sua conta.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lente": "luisa",
+        "objeto": "celular",
+        "gente": {
+          "esq": {
+            "pele": "#c98f66",
+            "cabelo": "#b9b4ae",
+            "corte": "curto-f",
+            "roupa": "#b5566b",
+            "idade": 63,
+            "oculos": true,
+            "brinco": true,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#b87b52",
+            "cabelo": "#1f1713",
+            "corte": "cacheado",
+            "roupa": "#3f7d6a",
+            "idade": 22
+          }
+        }
+      }
+    },
+    {
+      "id": 6,
+      "voz": "narrador",
+      "texto": "O Caio estava certo sobre o golpe. Mas, falando daquele jeito, a quem ela vai pedir ajuda da próxima vez?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "Certo no fato. E na forma?",
+        "objeto": "celular",
+        "gente": {
+          "esq": {
+            "pele": "#c98f66",
+            "cabelo": "#b9b4ae",
+            "corte": "curto-f",
+            "roupa": "#b5566b",
+            "idade": 63,
+            "oculos": true,
+            "brinco": true,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#b87b52",
+            "cabelo": "#1f1713",
+            "corte": "cacheado",
+            "roupa": "#3f7d6a",
+            "idade": 22
+          }
+        }
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "Ela colou o código da comadre #Shorts",
+    "descricao": "Dona Neide confiou na comadre e colou um código de presente grátis. O neto acertou o golpe e errou o tom.\n\nTrês cuidados que valem para qualquer aplicativo:\n1. Instale só pela loja oficial.\n2. Nunca cole código mandado por estranho, nem em nome de conhecido.\n3. Confira nas configurações quem tem permissão na sua conta.\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nQuando alguém da família cai num golpe, como você avisa sem humilhar?",
+    "tags": [
+      "shorts",
+      "golpe",
+      "golpe digital",
+      "segurança digital",
+      "família",
+      "avó e neto",
+      "inteligência artificial",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "localizations": {
+      "en": {
+        "title": "She pasted her friend's code #Shorts",
+        "description": "Neide trusted her old friend and pasted a free-gift code. Her grandson spotted the scam and got the tone wrong.\n\nThree habits for any app:\n1. Install only from the official store.\n2. Never paste a code sent by a stranger, even in a friend's name.\n3. Check in your settings who has access to your account.\n\nFictional characters. Script, narration and images made with the help of AI, under the editorial direction of Espelho Invertido.\n\nWhen someone in your family falls for a scam, how do you warn them without shaming them?"
+      },
+      "es": {
+        "title": "Pegó el código de su comadre #Shorts",
+        "description": "Doña Neide confió en su comadre y pegó un código de regalo gratis. El nieto vio la estafa y se equivocó en el tono.\n\nTres cuidados para cualquier aplicación:\n1. Instala solo desde la tienda oficial.\n2. Nunca pegues un código enviado por un extraño, aunque venga en nombre de un conocido.\n3. Revisa en la configuración quién tiene permiso en tu cuenta.\n\nPersonajes ficticios. Guion, narración e imágenes hechos con ayuda de inteligencia artificial, bajo la dirección editorial de Espelho Invertido.\n\nCuando alguien de tu familia cae en una estafa, ¿cómo avisas sin humillar?"
+      }
+    },
+    "thumbnail": {
+      "titulo": "Ela colou o código"
+    }
+  }
+}

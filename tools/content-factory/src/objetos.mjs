@@ -115,6 +115,15 @@ export const OBJETOS = {
     circulo(c, 0, 0, 94); circulo(c, 0, 0, 58); circulo(c, 0, 0, 14);
     for (let i = 0; i < 5; i++) { const a = (i * 2 * Math.PI) / 5 - Math.PI / 2; linha(c, Math.cos(a) * 14, Math.sin(a) * 14, Math.cos(a) * 58, Math.sin(a) * 58); }
   },
+  pao(c) {
+    c.ellipse(0, 6, 96, 50, -0.18, 0, Math.PI * 2);
+    for (const x of [-46, -4, 38]) { c.moveTo(x - 16, 30 - x * 0.18); c.quadraticCurveTo(x - 6, -10 - x * 0.18, x + 20, -26 - x * 0.18); }
+  },
+  moeda(c) {
+    circulo(c, 0, 0, 94); circulo(c, 0, 0, 78);
+    linha(c, -44, -26, -26, -42, -26, 42); linha(c, -44, 42, -8, 42);
+    c.moveTo(50, 0); c.ellipse(26, 0, 24, 42, 0, 0, Math.PI * 2);
+  },
 };
 
 /** Desenha o objeto centrado em (cx, cy); `tam` é a altura total em pixels. */
