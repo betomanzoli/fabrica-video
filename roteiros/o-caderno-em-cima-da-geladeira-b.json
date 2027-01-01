@@ -1,0 +1,211 @@
+{
+  "titulo": "O Caderno em Cima da Geladeira",
+  "formato": "short",
+  "chronicle_id": "f78f9c05-5ceb-4a50-9cd4-88b2e1a68ec4",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "mulher",
+      "texto": "Eu trabalho sessenta e seis horas por semana. No banco, escreveram: ocupação, nenhuma.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "Ocupação: nenhuma",
+        "rotulo": "Sílvia",
+        "objeto": "caderno",
+        "gente": {
+          "esq": {
+            "pele": "#d9a47c",
+            "cabelo": "#4a2f20",
+            "corte": "curto-f",
+            "roupa": "#8a9a5b",
+            "idade": 51,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#cf9a72",
+            "cabelo": "#5b4a3e",
+            "corte": "calvo",
+            "barba": "cheia",
+            "oculos": true,
+            "roupa": "#dfe6ea",
+            "idade": 47
+          }
+        },
+        "plano": "objeto"
+      }
+    },
+    {
+      "id": 2,
+      "voz": "narrador",
+      "texto": "Sílvia cuida da mãe e anota tudo num caderno. O irmão achou em cima da geladeira.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "ambos",
+        "objeto": "caderno",
+        "gente": {
+          "esq": {
+            "pele": "#d9a47c",
+            "cabelo": "#4a2f20",
+            "corte": "curto-f",
+            "roupa": "#8a9a5b",
+            "idade": 51,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#cf9a72",
+            "cabelo": "#5b4a3e",
+            "corte": "calvo",
+            "barba": "cheia",
+            "oculos": true,
+            "roupa": "#dfe6ea",
+            "idade": 47
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "voz": "homem",
+      "texto": "Eu mando dinheiro todo mês, nunca atrasei. Faço dois hospitais. Por que eu me sinto acusado por um caderno?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Marcos, o irmão",
+        "objeto": "caderno",
+        "gente": {
+          "esq": {
+            "pele": "#d9a47c",
+            "cabelo": "#4a2f20",
+            "corte": "curto-f",
+            "roupa": "#8a9a5b",
+            "idade": 51,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#cf9a72",
+            "cabelo": "#5b4a3e",
+            "corte": "calvo",
+            "barba": "cheia",
+            "oculos": true,
+            "roupa": "#dfe6ea",
+            "idade": 47
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "voz": "mulher",
+      "texto": "É o que está escrito. Banho, remédio, quatro vezes de pé na madrugada.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Sílvia",
+        "objeto": "caderno",
+        "gente": {
+          "esq": {
+            "pele": "#d9a47c",
+            "cabelo": "#4a2f20",
+            "corte": "curto-f",
+            "roupa": "#8a9a5b",
+            "idade": 51,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#cf9a72",
+            "cabelo": "#5b4a3e",
+            "corte": "calvo",
+            "barba": "cheia",
+            "oculos": true,
+            "roupa": "#dfe6ea",
+            "idade": 47
+          }
+        }
+      }
+    },
+    {
+      "id": 5,
+      "voz": "narrador",
+      "texto": "Ele foi lá ajudar. Voltou doze minutos depois, com a calça molhada até o joelho. A cuidadora disse: então anota.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "ambos",
+        "objeto": "caderno",
+        "gente": {
+          "esq": {
+            "pele": "#d9a47c",
+            "cabelo": "#4a2f20",
+            "corte": "curto-f",
+            "roupa": "#8a9a5b",
+            "idade": 51,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#cf9a72",
+            "cabelo": "#5b4a3e",
+            "corte": "calvo",
+            "barba": "cheia",
+            "oculos": true,
+            "roupa": "#dfe6ea",
+            "idade": 47
+          }
+        }
+      }
+    },
+    {
+      "id": 6,
+      "voz": "narrador",
+      "texto": "Ele destampou a caneta e perguntou à irmã em que coluna punha o próprio nome.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "Em que coluna?",
+        "objeto": "caderno",
+        "gente": {
+          "esq": {
+            "pele": "#d9a47c",
+            "cabelo": "#4a2f20",
+            "corte": "curto-f",
+            "roupa": "#8a9a5b",
+            "idade": 51,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#cf9a72",
+            "cabelo": "#5b4a3e",
+            "corte": "calvo",
+            "barba": "cheia",
+            "oculos": true,
+            "roupa": "#dfe6ea",
+            "idade": 47
+          }
+        }
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "Sessenta e seis horas. Ocupação: nenhuma #Shorts",
+    "descricao": "Marcos nunca atrasou o dinheiro da mãe. Sílvia anotou as madrugadas. O caderno estava em cima da geladeira.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/f78f9c05-5ceb-4a50-9cd4-88b2e1a68ec4?utm_source=youtube&utm_medium=short&utm_campaign=2027-w01-o-caderno-em-cima-da-geladeira\n\nFonte:\nIBGE, PNAD Contínua 2022, Outras Formas de Trabalho (via Agência Gov, 11/08/2023) - https://agenciagov.ebc.com.br/noticias/202308/em-2022-mulheres-dedicaram-9-6-horas-por-semana-a-mais-do-que-os-homens-aos-afazeres-domesticos-ou-ao-cuidado-de-pessoas\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nSe a sua família tivesse esse caderno, em qual coluna estaria o seu nome?",
+    "tags": [
+      "shorts",
+      "cuidar da mãe",
+      "trabalho invisível",
+      "irmãos",
+      "alzheimer",
+      "família",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "thumbnail": {
+      "titulo": "Sessenta e seis horas. Ocupação: nenhuma"
+    }
+  }
+}

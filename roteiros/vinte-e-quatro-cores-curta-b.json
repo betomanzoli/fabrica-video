@@ -1,0 +1,145 @@
+{
+  "titulo": "Vinte e Quatro Cores",
+  "formato": "short",
+  "chronicle_id": "7b0fdbf3-96bb-42aa-88d5-07f2bfb5bb83",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "narrador",
+      "texto": "A escola pediu dois litros de álcool para uma criança.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "ambos",
+        "titulo": "Dois litros de álcool",
+        "objeto": "lapis",
+        "gente": {
+          "esq": {
+            "pele": "#8a5636",
+            "cabelo": "#1a1310",
+            "corte": "cacheado",
+            "roupa": "#d9a441",
+            "idade": 34,
+            "brinco": true,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#b98058",
+            "cabelo": "#2b1d15",
+            "corte": "curto",
+            "roupa": "#3d6a94",
+            "idade": 36
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "voz": "mulher",
+      "texto": "Isso aqui é a despensa da escola. A gente parcela em três vezes e chega em abril devendo.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Jussara, a mãe",
+        "objeto": "lapis",
+        "gente": {
+          "esq": {
+            "pele": "#8a5636",
+            "cabelo": "#1a1310",
+            "corte": "cacheado",
+            "roupa": "#d9a441",
+            "idade": 34,
+            "brinco": true,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#b98058",
+            "cabelo": "#2b1d15",
+            "corte": "curto",
+            "roupa": "#3d6a94",
+            "idade": 36
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "voz": "homem",
+      "texto": "Risca o que quiser, menos o lápis de vinte e quatro cores. Eu passei um ano desenhando céu verde, porque o azul acabava primeiro.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Cristiano, o pai",
+        "objeto": "lapis",
+        "gente": {
+          "esq": {
+            "pele": "#8a5636",
+            "cabelo": "#1a1310",
+            "corte": "cacheado",
+            "roupa": "#d9a441",
+            "idade": 34,
+            "brinco": true,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#b98058",
+            "cabelo": "#2b1d15",
+            "corte": "curto",
+            "roupa": "#3d6a94",
+            "idade": 36
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "voz": "narrador",
+      "texto": "A menina pegou a caixa menor. O pai disse que queria dar a grande. Eu sei, ela respondeu. Mas aí em abril vocês brigam.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "Aí em abril vocês brigam",
+        "objeto": "lapis",
+        "gente": {
+          "esq": {
+            "pele": "#8a5636",
+            "cabelo": "#1a1310",
+            "corte": "cacheado",
+            "roupa": "#d9a441",
+            "idade": 34,
+            "brinco": true,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#b98058",
+            "cabelo": "#2b1d15",
+            "corte": "curto",
+            "roupa": "#3d6a94",
+            "idade": 36
+          }
+        }
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "Dois litros de álcool na lista da escola #Shorts",
+    "descricao": "Jussara quer riscar a lista inteira. Cristiano não abre mão de um lápis. A filha está ouvindo a conta.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/7b0fdbf3-96bb-42aa-88d5-07f2bfb5bb83?utm_source=youtube&utm_medium=short&utm_campaign=2027-w01-vinte-e-quatro-cores\n\nFonte:\nLei nº 12.886, de 26 de novembro de 2013 (material escolar de uso coletivo) - https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12886.htm\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nA filha escolheu a caixa menor, para ninguém brigar. O que a sua criança já aprendeu a não pedir?",
+    "tags": [
+      "shorts",
+      "lista de material",
+      "volta às aulas",
+      "escola",
+      "pais separados",
+      "família",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "thumbnail": {
+      "titulo": "Dois litros de álcool na lista da escola"
+    }
+  }
+}

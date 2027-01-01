@@ -1,0 +1,237 @@
+{
+  "titulo": "O Caminho Mais Longo",
+  "formato": "short",
+  "chronicle_id": "2a0c4261-6bba-4901-a530-7569878d67f3",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "homem",
+      "texto": "Pela terceira vez, a câmera me parou. Eu não sou o procurado.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "Era o homem errado",
+        "rotulo": "Josué",
+        "objeto": "camera",
+        "gente": {
+          "esq": {
+            "pele": "#6b422a",
+            "cabelo": "#15100d",
+            "corte": "curto",
+            "barba": "cheia",
+            "roupa": "#c98a2b",
+            "idade": 33
+          },
+          "dir": {
+            "pele": "#99633f",
+            "cabelo": "#2a1a14",
+            "corte": "coque",
+            "roupa": "#2f3f5c",
+            "idade": 38,
+            "mulher": true
+          }
+        },
+        "plano": "objeto"
+      }
+    },
+    {
+      "id": 2,
+      "voz": "homem",
+      "texto": "Eu tenho três papéis da delegacia que provam isso. A câmera não lê papel.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Josué, eletricista",
+        "objeto": "camera",
+        "gente": {
+          "esq": {
+            "pele": "#6b422a",
+            "cabelo": "#15100d",
+            "corte": "curto",
+            "barba": "cheia",
+            "roupa": "#c98a2b",
+            "idade": 33
+          },
+          "dir": {
+            "pele": "#99633f",
+            "cabelo": "#2a1a14",
+            "corte": "coque",
+            "roupa": "#2f3f5c",
+            "idade": 38,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "voz": "mulher",
+      "texto": "Foi esse sistema que achou o homem que matou meu pai, seis anos depois. Agora a minha mãe apaga a luz à noite.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Patrícia, guarda e cunhada",
+        "objeto": "camera",
+        "gente": {
+          "esq": {
+            "pele": "#6b422a",
+            "cabelo": "#15100d",
+            "corte": "curto",
+            "barba": "cheia",
+            "roupa": "#c98a2b",
+            "idade": 33
+          },
+          "dir": {
+            "pele": "#99633f",
+            "cabelo": "#2a1a14",
+            "corte": "coque",
+            "roupa": "#2f3f5c",
+            "idade": 38,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "voz": "narrador",
+      "texto": "Prender a pessoa errada é um dano. Num teste do governo americano, muitos programas confundiam certos grupos dez, até cem vezes mais.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "ambos",
+        "objeto": "camera",
+        "gente": {
+          "esq": {
+            "pele": "#6b422a",
+            "cabelo": "#15100d",
+            "corte": "curto",
+            "barba": "cheia",
+            "roupa": "#c98a2b",
+            "idade": 33
+          },
+          "dir": {
+            "pele": "#99633f",
+            "cabelo": "#2a1a14",
+            "corte": "coque",
+            "roupa": "#2f3f5c",
+            "idade": 38,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 5,
+      "voz": "narrador",
+      "texto": "Os dois saem para comprar pão. A padaria fica a duas quadras. Ele dá a volta no bairro, longe de cada câmera.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "objeto": "camera",
+        "gente": {
+          "esq": {
+            "pele": "#6b422a",
+            "cabelo": "#15100d",
+            "corte": "curto",
+            "barba": "cheia",
+            "roupa": "#c98a2b",
+            "idade": 33
+          },
+          "dir": {
+            "pele": "#99633f",
+            "cabelo": "#2a1a14",
+            "corte": "coque",
+            "roupa": "#2f3f5c",
+            "idade": 38,
+            "mulher": true
+          }
+        },
+        "plano": "porta",
+        "titulo": "A padaria fica a duas quadras"
+      }
+    },
+    {
+      "id": 6,
+      "voz": "mulher",
+      "texto": "Por aqui não tem câmera nenhuma. Se te assaltarem, ninguém vê.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Patrícia",
+        "objeto": "camera",
+        "gente": {
+          "esq": {
+            "pele": "#6b422a",
+            "cabelo": "#15100d",
+            "corte": "curto",
+            "barba": "cheia",
+            "roupa": "#c98a2b",
+            "idade": 33
+          },
+          "dir": {
+            "pele": "#99633f",
+            "cabelo": "#2a1a14",
+            "corte": "coque",
+            "roupa": "#2f3f5c",
+            "idade": 38,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 7,
+      "voz": "homem",
+      "texto": "Pois é. Você iria por onde?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "Você iria por onde?",
+        "objeto": "camera",
+        "gente": {
+          "esq": {
+            "pele": "#6b422a",
+            "cabelo": "#15100d",
+            "corte": "curto",
+            "barba": "cheia",
+            "roupa": "#c98a2b",
+            "idade": 33
+          },
+          "dir": {
+            "pele": "#99633f",
+            "cabelo": "#2a1a14",
+            "corte": "coque",
+            "roupa": "#2f3f5c",
+            "idade": 38,
+            "mulher": true
+          }
+        }
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "A câmera achou o homem errado. De novo #Shorts",
+    "descricao": "Josué foi levado três vezes no lugar de outro. Patrícia esperou seis anos por uma prisão. Os dois olham para a mesma câmera.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/2a0c4261-6bba-4901-a530-7569878d67f3?utm_source=youtube&utm_medium=short&utm_campaign=2027-w01-o-caminho-mais-longo\n\nFontes:\nNIST, Face Recognition Vendor Test Part 3: Demographic Effects (NISTIR 8280, 2019) - https://nvlpubs.nist.gov/nistpubs/ir/2019/NIST.IR.8280.pdf\nCanaltech, 31/03/2026: homem detido quatro vezes por engano em São Paulo - https://canaltech.com.br/seguranca/homem-e-detido-4-vezes-por-engano-devido-a-erro-em-cameras-do-smart-sampa/\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nQuando você se sente mais seguro, sabe quem está dando a volta?",
+    "tags": [
+      "shorts",
+      "reconhecimento facial",
+      "câmeras",
+      "segurança",
+      "tecnologia",
+      "família",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "thumbnail": {
+      "titulo": "A câmera achou o homem errado. De novo"
+    }
+  }
+}
