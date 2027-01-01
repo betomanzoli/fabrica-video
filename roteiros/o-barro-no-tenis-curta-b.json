@@ -1,0 +1,150 @@
+{
+  "titulo": "O Barro no Tênis",
+  "formato": "short",
+  "chronicle_id": "dec25101-7b72-4cda-8790-46c29d33a357",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "narrador",
+      "texto": "O barro no tênis dele era dos potes sagrados da vizinha.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "Barro no tênis",
+        "objeto": "tenis",
+        "gente": {
+          "esq": {
+            "pele": "#a9744c",
+            "cabelo": "#6e665e",
+            "corte": "curto",
+            "barba": "bigode",
+            "roupa": "#c9b28a",
+            "idade": 57
+          },
+          "dir": {
+            "pele": "#94603d",
+            "cabelo": "#3a261c",
+            "corte": "longo",
+            "roupa": "#4b7a57",
+            "idade": 54,
+            "oculos": true,
+            "mulher": true
+          }
+        },
+        "plano": "objeto"
+      }
+    },
+    {
+      "id": 2,
+      "voz": "homem",
+      "texto": "Deixa quieto. Ele arrumou serviço faz cinco semanas. A gente compra uns potes e deixa no portão.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "O tio",
+        "objeto": "tenis",
+        "gente": {
+          "esq": {
+            "pele": "#a9744c",
+            "cabelo": "#6e665e",
+            "corte": "curto",
+            "barba": "bigode",
+            "roupa": "#c9b28a",
+            "idade": 57
+          },
+          "dir": {
+            "pele": "#94603d",
+            "cabelo": "#3a261c",
+            "corte": "longo",
+            "roupa": "#4b7a57",
+            "idade": 54,
+            "oculos": true,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "voz": "mulher",
+      "texto": "Sem dizer nada, não. Eu vi pela janela, e puxei a cortina. Calça o tênis. Nós vamos atravessar a rua.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "rotulo": "Creusa, a tia",
+        "objeto": "tenis",
+        "gente": {
+          "esq": {
+            "pele": "#a9744c",
+            "cabelo": "#6e665e",
+            "corte": "curto",
+            "barba": "bigode",
+            "roupa": "#c9b28a",
+            "idade": 57
+          },
+          "dir": {
+            "pele": "#94603d",
+            "cabelo": "#3a261c",
+            "corte": "longo",
+            "roupa": "#4b7a57",
+            "idade": 54,
+            "oculos": true,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "voz": "narrador",
+      "texto": "Quantas vezes você puxou a cortina e chamou isso de não se meter?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "Quem puxou a cortina?",
+        "objeto": "tenis",
+        "gente": {
+          "esq": {
+            "pele": "#a9744c",
+            "cabelo": "#6e665e",
+            "corte": "curto",
+            "barba": "bigode",
+            "roupa": "#c9b28a",
+            "idade": 57
+          },
+          "dir": {
+            "pele": "#94603d",
+            "cabelo": "#3a261c",
+            "corte": "longo",
+            "roupa": "#4b7a57",
+            "idade": 54,
+            "oculos": true,
+            "mulher": true
+          }
+        }
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "Tinha barro no tênis dele #Shorts",
+    "descricao": "O tio quer comprar potes novos e não dizer nada. Creusa viu da janela. O rapaz ficou com o bilhete.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/dec25101-7b72-4cda-8790-46c29d33a357?utm_source=youtube&utm_medium=short&utm_campaign=2027-w01-o-barro-no-tenis\n\nFontes:\nLei nº 11.635, de 27 de dezembro de 2007 (Dia Nacional de Combate à Intolerância Religiosa) - https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11635.htm\nLei nº 14.532, de 11 de janeiro de 2023 (racismo religioso) - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14532.htm\nCódigo Penal, art. 208 - https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm\nAgência Brasil, 20/03/2023: acervo de 519 objetos sagrados apreendidos pela polícia entre 1890 e 1946 - https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2023-03/acordo-preve-ampliar-acervo-de-objetos-de-religioes-afro-brasileiras\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nQuantas vezes você fechou a cortina e chamou isso de não se meter?",
+    "tags": [
+      "shorts",
+      "intolerância religiosa",
+      "vizinhos",
+      "fé",
+      "igreja",
+      "família",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "thumbnail": {
+      "titulo": "Tinha barro no tênis dele"
+    }
+  }
+}

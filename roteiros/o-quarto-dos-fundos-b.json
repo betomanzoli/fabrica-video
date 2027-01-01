@@ -1,0 +1,218 @@
+{
+  "titulo": "O Quarto dos Fundos",
+  "formato": "short",
+  "chronicle_id": "aa885479-0a75-4eb4-8a2c-e67a76bbd40d",
+  "cenas": [
+    {
+      "id": 1,
+      "voz": "mulher",
+      "texto": "Eu cheguei nesta casa com onze anos. A minha mala nunca foi desfeita.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "titulo": "A mala nunca desfeita",
+        "objeto": "mala",
+        "gente": {
+          "esq": {
+            "pele": "#704329",
+            "cabelo": "#8f8880",
+            "corte": "coque",
+            "roupa": "#b9574a",
+            "idade": 58,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#ecc4a0",
+            "cabelo": "#c9a667",
+            "corte": "curto-f",
+            "roupa": "#4d5f7e",
+            "idade": 61,
+            "brinco": true,
+            "mulher": true
+          }
+        },
+        "plano": "objeto"
+      }
+    },
+    {
+      "id": 2,
+      "voz": "narrador",
+      "texto": "Heloísa diz que ela é da família. Júlia, a filha, pergunta: então qual é o sobrenome dela?",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "dir",
+        "objeto": "mala",
+        "gente": {
+          "esq": {
+            "pele": "#704329",
+            "cabelo": "#8f8880",
+            "corte": "coque",
+            "roupa": "#b9574a",
+            "idade": 58,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#ecc4a0",
+            "cabelo": "#c9a667",
+            "corte": "curto-f",
+            "roupa": "#4d5f7e",
+            "idade": 61,
+            "brinco": true,
+            "mulher": true
+          },
+          "fala": {
+            "pele": "#e3b48f",
+            "cabelo": "#6b4327",
+            "corte": "longo",
+            "roupa": "#d8b04a",
+            "idade": 27,
+            "mulher": true
+          }
+        },
+        "rotulo": "Júlia, a filha"
+      }
+    },
+    {
+      "id": 3,
+      "voz": "narrador",
+      "texto": "Foram quarenta e sete anos sem salário e sem férias. E foi na cama dela que a Heloísa dormiu na noite em que perdeu o pai.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "ambos",
+        "objeto": "mala",
+        "gente": {
+          "esq": {
+            "pele": "#704329",
+            "cabelo": "#8f8880",
+            "corte": "coque",
+            "roupa": "#b9574a",
+            "idade": 58,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#ecc4a0",
+            "cabelo": "#c9a667",
+            "corte": "curto-f",
+            "roupa": "#4d5f7e",
+            "idade": 61,
+            "brinco": true,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "voz": "narrador",
+      "texto": "Isso é crime e tem nome na lei. Dá para denunciar sem se identificar, é só ligar para o Disque Cem.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "nenhum",
+        "objeto": "celular",
+        "gente": {
+          "esq": {
+            "pele": "#704329",
+            "cabelo": "#8f8880",
+            "corte": "coque",
+            "roupa": "#b9574a",
+            "idade": 58,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#ecc4a0",
+            "cabelo": "#c9a667",
+            "corte": "curto-f",
+            "roupa": "#4d5f7e",
+            "idade": 61,
+            "brinco": true,
+            "mulher": true
+          }
+        },
+        "plano": "objeto",
+        "titulo": "Disque 100"
+      }
+    },
+    {
+      "id": 5,
+      "voz": "narrador",
+      "texto": "Júlia ligou e ia falar primeiro. Lindalva puxou uma cadeira da mesa onde servia o almoço, e sentou.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "ambos",
+        "objeto": "mala",
+        "gente": {
+          "esq": {
+            "pele": "#704329",
+            "cabelo": "#8f8880",
+            "corte": "coque",
+            "roupa": "#b9574a",
+            "idade": 58,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#e3b48f",
+            "cabelo": "#6b4327",
+            "corte": "longo",
+            "roupa": "#d8b04a",
+            "idade": 27,
+            "mulher": true
+          }
+        }
+      }
+    },
+    {
+      "id": 6,
+      "voz": "mulher",
+      "texto": "Me dá aqui. O nome é meu.",
+      "visual": {
+        "tipo": "mesa",
+        "kicker": "Espelho Invertido",
+        "lado": "esq",
+        "rotulo": "Lindalva da Conceição",
+        "objeto": "mala",
+        "gente": {
+          "esq": {
+            "pele": "#704329",
+            "cabelo": "#8f8880",
+            "corte": "coque",
+            "roupa": "#b9574a",
+            "idade": 58,
+            "mulher": true
+          },
+          "dir": {
+            "pele": "#ecc4a0",
+            "cabelo": "#c9a667",
+            "corte": "curto-f",
+            "roupa": "#4d5f7e",
+            "idade": 61,
+            "brinco": true,
+            "mulher": true
+          }
+        }
+      }
+    }
+  ],
+  "metadados": {
+    "titulo_youtube": "Ela chegou com onze anos e uma mala #Shorts",
+    "descricao": "Heloísa diz que ela é da família. Júlia pergunta o sobrenome. Só Lindalva sabia responder.\n\nA crônica inteira, grátis: https://espelhoinvertido.online/library/chronicle/aa885479-0a75-4eb4-8a2c-e67a76bbd40d?utm_source=youtube&utm_medium=short&utm_campaign=2027-w01-o-quarto-dos-fundos\n\nFontes:\nCódigo Penal, art. 149 - https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm\nLei nº 12.064, de 29 de outubro de 2009 (Dia Nacional de Combate ao Trabalho Escravo) - https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12064.htm\nLei Complementar nº 150, de 1º de junho de 2015 (emprego doméstico) - https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp150.htm\nMinistério do Trabalho e Emprego, via Agência Gov, 12/06/2026 (resgate em Bragança Paulista) - https://agenciagov.ebc.com.br/noticias/202606/trabalhadora-domestica-e-resgatada-apos-49-anos-submetida-a-condicoes-analogas-a-escravidao-no-interior-de-sao-paulo\n\nPersonagens e situações fictícios. Roteiro, narração e imagens produzidos com auxílio de inteligência artificial, sob a direção conceitual do Espelho Invertido.\n\nQuem, na sua família, você chama pelo primeiro nome e nunca perguntou o resto?",
+    "tags": [
+      "shorts",
+      "empregada doméstica",
+      "trabalho doméstico",
+      "direitos",
+      "memória",
+      "família",
+      "debate",
+      "pensamento crítico",
+      "espelho invertido"
+    ],
+    "thumbnail": {
+      "titulo": "Ela chegou com onze anos e uma mala"
+    }
+  }
+}
